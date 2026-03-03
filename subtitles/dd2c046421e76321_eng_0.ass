@@ -1,0 +1,477 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.44,0:00:15.52,Default,,0,0,0,,>> [ YAWNING ]
+Dialogue: 0,0:00:15.52,0:00:46.02,Default,,0,0,0,,[ RUMBLING ]\N>> [ CHITTERING ]\N[ RUMBLING INTENSIFIES ]
+Dialogue: 0,0:00:46.02,0:00:49.59,Default,,0,0,0,,>> [ CHITTERING ]\N[ RUMBLING INTENSIFIES ]\N>> [ CHITTERS ]
+Dialogue: 0,0:00:49.59,0:00:50.29,Default,,0,0,0,,[ RUMBLING INTENSIFIES ]\N>> [ CHITTERS ]\N>> [ GASPS ]
+Dialogue: 0,0:00:50.29,0:00:51.06,Default,,0,0,0,,>> [ CHITTERS ]\N>> [ GASPS ]\NAAAAAH!
+Dialogue: 0,0:00:51.06,0:00:52.26,Default,,0,0,0,,>> [ GASPS ]\NAAAAAH!\N>> [ ROARS ]
+Dialogue: 0,0:00:53.86,0:00:57.73,Default,,0,0,0,,>> ♪ SO MAKE WAY TO START THE\NREVOLUTION ♪\N♪ MAKE WAY
+Dialogue: 0,0:00:57.73,0:00:59.56,Default,,0,0,0,,REVOLUTION ♪\N♪ MAKE WAY\N♪ WE'RE GONNA HAVE FUN TONIGHT
+Dialogue: 0,0:00:59.57,0:01:00.94,Default,,0,0,0,,♪ MAKE WAY\N♪ WE'RE GONNA HAVE FUN TONIGHT\N♪ MAKE WAY TO START THE
+Dialogue: 0,0:01:00.93,0:01:02.13,Default,,0,0,0,,♪ WE'RE GONNA HAVE FUN TONIGHT\N♪ MAKE WAY TO START THE\NREVOLUTION ♪
+Dialogue: 0,0:01:02.13,0:01:04.63,Default,,0,0,0,,♪ MAKE WAY TO START THE\NREVOLUTION ♪\N>> ♪ SO MAKE WAY
+Dialogue: 0,0:01:04.64,0:01:06.21,Default,,0,0,0,,REVOLUTION ♪\N>> ♪ SO MAKE WAY\N>> ♪ SO MAKE WAY TO START THE
+Dialogue: 0,0:01:06.21,0:01:07.64,Default,,0,0,0,,>> ♪ SO MAKE WAY\N>> ♪ SO MAKE WAY TO START THE\NREVOLUTION ♪
+Dialogue: 0,0:01:07.64,0:01:08.91,Default,,0,0,0,,>> ♪ SO MAKE WAY TO START THE\NREVOLUTION ♪\N♪ MAKE WAY TO START THE
+Dialogue: 0,0:01:08.91,0:01:09.91,Default,,0,0,0,,REVOLUTION ♪\N♪ MAKE WAY TO START THE\NREVOLUTION ♪
+Dialogue: 0,0:01:09.91,0:01:11.94,Default,,0,0,0,,♪ MAKE WAY TO START THE\NREVOLUTION ♪\N♪ SO MAKE WAY
+Dialogue: 0,0:01:25.16,0:01:37.57,Default,,0,0,0,,>> Rex: AND {\i1}WHAT{\i0} ARE WE DOING IN\NTHE MIDDLE OF NOWHERE?\N>> Dr. Holiday: WEREN'T YOU IN
+Dialogue: 0,0:01:37.57,0:01:38.14,Default,,0,0,0,,THE MIDDLE OF NOWHERE?\N>> Dr. Holiday: WEREN'T YOU IN\NTHE BRIEFING?
+Dialogue: 0,0:01:38.14,0:01:39.14,Default,,0,0,0,,>> Dr. Holiday: WEREN'T YOU IN\NTHE BRIEFING?\N>> Rex: I THOUGHT "CHINESE
+Dialogue: 0,0:01:39.14,0:01:40.31,Default,,0,0,0,,THE BRIEFING?\N>> Rex: I THOUGHT "CHINESE\NHOT SPOT" MEANT WE WERE GETTING
+Dialogue: 0,0:01:40.31,0:01:40.78,Default,,0,0,0,,>> Rex: I THOUGHT "CHINESE\NHOT SPOT" MEANT WE WERE GETTING\NTAKE-OUT.
+Dialogue: 0,0:01:40.77,0:01:42.04,Default,,0,0,0,,HOT SPOT" MEANT WE WERE GETTING\NTAKE-OUT.\N>> Dr. Holiday: LAST NIGHT, THIS
+Dialogue: 0,0:01:42.04,0:01:43.97,Default,,0,0,0,,TAKE-OUT.\N>> Dr. Holiday: LAST NIGHT, THIS\NWAS A THRIVING VILLAGE.
+Dialogue: 0,0:01:43.98,0:01:49.55,Default,,0,0,0,,>> Dr. Holiday: LAST NIGHT, THIS\NWAS A THRIVING VILLAGE.\NNOW IT'S GONE.
+Dialogue: 0,0:01:49.55,0:01:50.75,Default,,0,0,0,,WAS A THRIVING VILLAGE.\NNOW IT'S GONE.\N>> Six: AT LEAST THE PEOPLE GOT
+Dialogue: 0,0:01:50.75,0:01:51.98,Default,,0,0,0,,NOW IT'S GONE.\N>> Six: AT LEAST THE PEOPLE GOT\NOUT IN TIME.
+Dialogue: 0,0:01:51.98,0:01:53.75,Default,,0,0,0,,>> Six: AT LEAST THE PEOPLE GOT\NOUT IN TIME.\N>> Dr. Holiday: OKAY, THIS IS
+Dialogue: 0,0:01:53.75,0:01:54.42,Default,,0,0,0,,OUT IN TIME.\N>> Dr. Holiday: OKAY, THIS IS\NSTRANGE.
+Dialogue: 0,0:01:54.42,0:01:56.12,Default,,0,0,0,,>> Dr. Holiday: OKAY, THIS IS\NSTRANGE.\NALL TRACES OF METAL -- IRON,
+Dialogue: 0,0:01:56.12,0:01:58.62,Default,,0,0,0,,STRANGE.\NALL TRACES OF METAL -- IRON,\NCOPPER, ZINC -- ARE GONE,
+Dialogue: 0,0:01:58.62,0:02:00.32,Default,,0,0,0,,ALL TRACES OF METAL -- IRON,\NCOPPER, ZINC -- ARE GONE,\NCOMPLETELY EXTRACTED.
+Dialogue: 0,0:02:00.33,0:02:01.90,Default,,0,0,0,,COPPER, ZINC -- ARE GONE,\NCOMPLETELY EXTRACTED.\NWHAT COULD DO THIS?
+Dialogue: 0,0:02:01.89,0:02:04.56,Default,,0,0,0,,COMPLETELY EXTRACTED.\NWHAT COULD DO THIS?\N>> Rex: TORNADO?
+Dialogue: 0,0:02:04.56,0:02:07.16,Default,,0,0,0,,WHAT COULD DO THIS?\N>> Rex: TORNADO?\NMAGNETIC TORNADO?
+Dialogue: 0,0:02:07.17,0:02:08.17,Default,,0,0,0,,>> Rex: TORNADO?\NMAGNETIC TORNADO?\N>> Six: THIS WAS AN ATTACK.
+Dialogue: 0,0:02:08.17,0:02:09.20,Default,,0,0,0,,MAGNETIC TORNADO?\N>> Six: THIS WAS AN ATTACK.\N>> Dr. Holiday: ON AN UNARMED
+Dialogue: 0,0:02:09.20,0:02:10.97,Default,,0,0,0,,>> Six: THIS WAS AN ATTACK.\N>> Dr. Holiday: ON AN UNARMED\NVILLAGE IN THE GOBI DESERT?
+Dialogue: 0,0:02:10.97,0:02:16.64,Default,,0,0,0,,>> Dr. Holiday: ON AN UNARMED\NVILLAGE IN THE GOBI DESERT?\NIT DOESN'T ADD UP.
+Dialogue: 0,0:02:16.64,0:02:18.54,Default,,0,0,0,,VILLAGE IN THE GOBI DESERT?\NIT DOESN'T ADD UP.\NA COMPLEX ORGANIC CHEMICAL,
+Dialogue: 0,0:02:18.54,0:02:19.61,Default,,0,0,0,,IT DOESN'T ADD UP.\NA COMPLEX ORGANIC CHEMICAL,\NOXIDIZED.
+Dialogue: 0,0:02:19.61,0:02:21.11,Default,,0,0,0,,A COMPLEX ORGANIC CHEMICAL,\NOXIDIZED.\NIT MUST BREAK DOWN QUICKLY.
+Dialogue: 0,0:02:21.11,0:02:22.78,Default,,0,0,0,,OXIDIZED.\NIT MUST BREAK DOWN QUICKLY.\N[ BEEPING ]
+Dialogue: 0,0:02:22.78,0:02:23.85,Default,,0,0,0,,IT MUST BREAK DOWN QUICKLY.\N[ BEEPING ]\N>> Six: DISTRESS CALL.
+Dialogue: 0,0:02:23.85,0:02:24.62,Default,,0,0,0,,[ BEEPING ]\N>> Six: DISTRESS CALL.\NSOUTH OF HERE.
+Dialogue: 0,0:02:24.62,0:02:26.15,Default,,0,0,0,,>> Six: DISTRESS CALL.\NSOUTH OF HERE.\NANOTHER VILLAGE.
+Dialogue: 0,0:02:26.15,0:02:40.50,Default,,0,0,0,,>> Dr. Holiday: WE'RE OVER THE\NTOWN NOW.\N>> Rex: MAKE THAT {\i1}HALF{\i0} A TOWN.
+Dialogue: 0,0:02:40.50,0:02:41.20,Default,,0,0,0,,TOWN NOW.\N>> Rex: MAKE THAT {\i1}HALF{\i0} A TOWN.\N>> Bobo: AAH!
+Dialogue: 0,0:02:41.20,0:02:46.84,Default,,0,0,0,,>> Rex: MAKE THAT {\i1}HALF{\i0} A TOWN.\N>> Bobo: AAH!\N>> Rex: [ GASPS ]
+Dialogue: 0,0:02:46.84,0:02:51.81,Default,,0,0,0,,>> Bobo: AAH!\N>> Rex: [ GASPS ]\NUH, WHAT WAS THAT?
+Dialogue: 0,0:02:51.81,0:02:53.01,Default,,0,0,0,,>> Rex: [ GASPS ]\NUH, WHAT WAS THAT?\N>> Dr. Holiday: THEY'RE EATING
+Dialogue: 0,0:02:53.01,0:02:54.31,Default,,0,0,0,,UH, WHAT WAS THAT?\N>> Dr. Holiday: THEY'RE EATING\NTHE METAL AND LEAVING EVERYTHING
+Dialogue: 0,0:02:54.31,0:02:56.84,Default,,0,0,0,,>> Dr. Holiday: THEY'RE EATING\NTHE METAL AND LEAVING EVERYTHING\NELSE BEHIND, EVEN THE STONE.
+Dialogue: 0,0:02:56.85,0:02:57.58,Default,,0,0,0,,THE METAL AND LEAVING EVERYTHING\NELSE BEHIND, EVEN THE STONE.\NAMAZING.
+Dialogue: 0,0:02:57.58,0:02:59.65,Default,,0,0,0,,ELSE BEHIND, EVEN THE STONE.\NAMAZING.\NIT'S LIKE AN ORGANIC PROCESSING
+Dialogue: 0,0:02:59.65,0:03:01.55,Default,,0,0,0,,AMAZING.\NIT'S LIKE AN ORGANIC PROCESSING\NPLANT.
+Dialogue: 0,0:03:01.55,0:03:03.02,Default,,0,0,0,,IT'S LIKE AN ORGANIC PROCESSING\NPLANT.\N>> Six: REX. BOBO.
+Dialogue: 0,0:03:03.02,0:03:03.55,Default,,0,0,0,,PLANT.\N>> Six: REX. BOBO.\NWITH ME.
+Dialogue: 0,0:03:03.56,0:03:04.96,Default,,0,0,0,,>> Six: REX. BOBO.\NWITH ME.\N>> Dr. Holiday: YOU'RE GOING
+Dialogue: 0,0:03:04.96,0:03:05.66,Default,,0,0,0,,WITH ME.\N>> Dr. Holiday: YOU'RE GOING\NDOWN {\i1}THERE?{\i0}
+Dialogue: 0,0:03:05.66,0:03:07.29,Default,,0,0,0,,>> Dr. Holiday: YOU'RE GOING\NDOWN {\i1}THERE?{\i0}\N{\i1}I'M ALL FOR PHYSICAL FORCE WHEN{\i0}
+Dialogue: 0,0:03:07.29,0:03:08.79,Default,,0,0,0,,DOWN {\i1}THERE?{\i0}\N{\i1}I'M ALL FOR PHYSICAL FORCE WHEN{\i0}\N{\i1}NECESSARY, BUT I RECOMMEND --{\i0}
+Dialogue: 0,0:03:08.79,0:03:10.09,Default,,0,0,0,,{\i1}I'M ALL FOR PHYSICAL FORCE WHEN{\i0}\N{\i1}NECESSARY, BUT I RECOMMEND --{\i0}\N{\i1}>> Rex: IT'LL BE FINE.{\i0}
+Dialogue: 0,0:03:10.10,0:03:14.84,Default,,0,0,0,,{\i1}NECESSARY, BUT I RECOMMEND --{\i0}\N{\i1}>> Rex: IT'LL BE FINE.{\i0}\N{\i1}WE'RE PROFESSIONALS.{\i0}
+Dialogue: 0,0:03:14.83,0:03:16.56,Default,,0,0,0,,{\i1}>> Rex: IT'LL BE FINE.{\i0}\N{\i1}WE'RE PROFESSIONALS.{\i0}\N{\i1}>> Bobo: NEXT FLOOR -- LINGERIE,{\i0}
+Dialogue: 0,0:03:16.57,0:03:18.00,Default,,0,0,0,,{\i1}WE'RE PROFESSIONALS.{\i0}\N{\i1}>> Bobo: NEXT FLOOR -- LINGERIE,{\i0}\N{\i1}COOKWARE, AND GIANT MUTANT{\i0}
+Dialogue: 0,0:03:18.00,0:03:18.83,Default,,0,0,0,,{\i1}>> Bobo: NEXT FLOOR -- LINGERIE,{\i0}\N{\i1}COOKWARE, AND GIANT MUTANT{\i0}\N{\i1}GRASSHOPPERS.{\i0}
+Dialogue: 0,0:03:18.84,0:03:20.17,Default,,0,0,0,,{\i1}COOKWARE, AND GIANT MUTANT{\i0}\N{\i1}GRASSHOPPERS.{\i0}\N{\i1}>> Rex: DING.{\i0}
+Dialogue: 0,0:03:20.17,0:03:42.62,Default,,0,0,0,,{\i1}>> Six: IT LOOKS LIKE THE{\i0}\N{\i1}EVACUATION WAS SUCCESSFUL.{\i0}\N{\i1}[ RUMBLING ]{\i0}
+Dialogue: 0,0:03:42.63,0:03:49.87,Default,,0,0,0,,{\i1}EVACUATION WAS SUCCESSFUL.{\i0}\N{\i1}[ RUMBLING ]{\i0}\N{\i1}WEAPONS READY.{\i0}
+Dialogue: 0,0:03:49.87,0:03:51.77,Default,,0,0,0,,{\i1}[ RUMBLING ]{\i0}\N{\i1}WEAPONS READY.{\i0}\N{\i1}>> [ ROARS ]{\i0}
+Dialogue: 0,0:03:51.77,0:03:52.84,Default,,0,0,0,,{\i1}WEAPONS READY.{\i0}\N{\i1}>> [ ROARS ]{\i0}\N{\i1}>> [ CHITTERING ]{\i0}
+Dialogue: 0,0:03:52.84,0:03:54.21,Default,,0,0,0,,{\i1}>> [ ROARS ]{\i0}\N{\i1}>> [ CHITTERING ]{\i0}\N{\i1}[ RUMBLING ]{\i0}
+Dialogue: 0,0:03:54.21,0:03:56.14,Default,,0,0,0,,{\i1}>> [ CHITTERING ]{\i0}\N{\i1}[ RUMBLING ]{\i0}\N{\i1}>> Bobo: BUGS. I{\i0} {\i1}HATE{\i0} BUGS.
+Dialogue: 0,0:03:56.14,0:03:58.34,Default,,0,0,0,,{\i1}[ RUMBLING ]{\i0}\N{\i1}>> Bobo: BUGS. I{\i0} {\i1}HATE{\i0} BUGS.\N>> Rex: I'M GONNA CURE ONE SO WE
+Dialogue: 0,0:03:58.34,0:03:59.81,Default,,0,0,0,,{\i1}>> Bobo: BUGS. I{\i0} {\i1}HATE{\i0} BUGS.\N>> Rex: I'M GONNA CURE ONE SO WE\NCAN ASK THEM WHAT HAPPENED.
+Dialogue: 0,0:03:59.81,0:04:00.81,Default,,0,0,0,,>> Rex: I'M GONNA CURE ONE SO WE\NCAN ASK THEM WHAT HAPPENED.\N>> Six: NEGATIVE.
+Dialogue: 0,0:04:00.81,0:04:03.18,Default,,0,0,0,,CAN ASK THEM WHAT HAPPENED.\N>> Six: NEGATIVE.\NRUDIMENTARY BRAIN FUNCTION ONLY.
+Dialogue: 0,0:04:03.18,0:04:04.78,Default,,0,0,0,,>> Six: NEGATIVE.\NRUDIMENTARY BRAIN FUNCTION ONLY.\NTHESE INSECTS WERE {\i1}NEVER{\i0} PEOPLE.
+Dialogue: 0,0:04:04.78,0:04:06.35,Default,,0,0,0,,RUDIMENTARY BRAIN FUNCTION ONLY.\NTHESE INSECTS WERE {\i1}NEVER{\i0} PEOPLE.\N>> Bobo: YOU SAY IT LIKE IT'S A
+Dialogue: 0,0:04:06.35,0:04:07.52,Default,,0,0,0,,THESE INSECTS WERE {\i1}NEVER{\i0} PEOPLE.\N>> Bobo: YOU SAY IT LIKE IT'S A\NBAD THING.
+Dialogue: 0,0:04:07.52,0:04:12.22,Default,,0,0,0,,>> Bobo: YOU SAY IT LIKE IT'S A\NBAD THING.\NWHOA!
+Dialogue: 0,0:04:12.22,0:04:13.32,Default,,0,0,0,,BAD THING.\NWHOA!\N>> [ ROARS ]
+Dialogue: 0,0:04:13.33,0:04:15.63,Default,,0,0,0,,WHOA!\N>> [ ROARS ]\N>> Rex: I THOUGHT THOSE BLADES
+Dialogue: 0,0:04:15.63,0:04:17.96,Default,,0,0,0,,>> [ ROARS ]\N>> Rex: I THOUGHT THOSE BLADES\NCOULD SLICE THROUGH ANYTHING.
+Dialogue: 0,0:04:17.96,0:04:19.26,Default,,0,0,0,,>> Rex: I THOUGHT THOSE BLADES\NCOULD SLICE THROUGH ANYTHING.\N>> Dr. Holiday: You didn't {\i1}ask,{\i0}
+Dialogue: 0,0:04:19.27,0:04:20.54,Default,,0,0,0,,COULD SLICE THROUGH ANYTHING.\N>> Dr. Holiday: You didn't {\i1}ask,{\i0}\N{\i1}but scans say their shells are{\i0}
+Dialogue: 0,0:04:20.53,0:04:22.70,Default,,0,0,0,,>> Dr. Holiday: You didn't {\i1}ask,{\i0}\N{\i1}but scans say their shells are{\i0}\N{\i1}an enhanced alloy, hyperatomic{\i0}
+Dialogue: 0,0:04:22.70,0:04:23.37,Default,,0,0,0,,{\i1}but scans say their shells are{\i0}\N{\i1}an enhanced alloy, hyperatomic{\i0}\N{\i1}bonds.{\i0}
+Dialogue: 0,0:04:23.37,0:04:25.37,Default,,0,0,0,,{\i1}an enhanced alloy, hyperatomic{\i0}\N{\i1}bonds.{\i0}\N{\i1}>> Six: NOTED.{\i0}
+Dialogue: 0,0:04:25.37,0:04:49.13,Default,,0,0,0,,{\i1}>> Rex: [ GRUNTING ]{\i0}\N{\i1}I MAKE METAL.{\i0}\N{\i1}THEY{\i0} {\i1}EAT{\i0} METAL.
+Dialogue: 0,0:04:49.13,0:04:50.96,Default,,0,0,0,,{\i1}I MAKE METAL.{\i0}\N{\i1}THEY{\i0} {\i1}EAT{\i0} METAL.\NSHOULD WE HAVE PUT THIS TOGETHER
+Dialogue: 0,0:04:50.96,0:04:51.79,Default,,0,0,0,,{\i1}THEY{\i0} {\i1}EAT{\i0} METAL.\NSHOULD WE HAVE PUT THIS TOGETHER\NSOONER?
+Dialogue: 0,0:04:51.80,0:04:56.77,Default,,0,0,0,,SHOULD WE HAVE PUT THIS TOGETHER\NSOONER?\N>> [ ROARS ]
+Dialogue: 0,0:04:56.77,0:04:58.37,Default,,0,0,0,,SOONER?\N>> [ ROARS ]\N>> Rex: AND NOW YOU'RE SPITTING
+Dialogue: 0,0:04:58.37,0:04:59.30,Default,,0,0,0,,>> [ ROARS ]\N>> Rex: AND NOW YOU'RE SPITTING\NON ME.
+Dialogue: 0,0:04:59.31,0:05:00.71,Default,,0,0,0,,>> Rex: AND NOW YOU'RE SPITTING\NON ME.\N>> Dr. Holiday: Rex, careful!
+Dialogue: 0,0:05:00.71,0:05:02.14,Default,,0,0,0,,ON ME.\N>> Dr. Holiday: Rex, careful!\NThat ichor -- it's a pheromone
+Dialogue: 0,0:05:02.14,0:05:02.61,Default,,0,0,0,,>> Dr. Holiday: Rex, careful!\NThat ichor -- it's a pheromone\Ntag.
+Dialogue: 0,0:05:02.61,0:05:04.44,Default,,0,0,0,,That ichor -- it's a pheromone\Ntag.\NWHATEVER YOU DO, DON'T GET
+Dialogue: 0,0:05:04.44,0:05:06.41,Default,,0,0,0,,tag.\NWHATEVER YOU DO, DON'T GET\NSPRAYED.
+Dialogue: 0,0:05:06.41,0:05:09.71,Default,,0,0,0,,WHATEVER YOU DO, DON'T GET\NSPRAYED.\N>> [ SCREECHES ]
+Dialogue: 0,0:05:09.72,0:05:11.99,Default,,0,0,0,,SPRAYED.\N>> [ SCREECHES ]\N>> Bobo: ANYONE GOT A SWATTER?
+Dialogue: 0,0:05:11.98,0:05:31.20,Default,,0,0,0,,>> Six: FALL BACK!\N[ RUMBLING ]
+Dialogue: 0,0:05:31.20,0:05:43.48,Default,,0,0,0,,>> Bobo: I'VE BEEN RUN OUT OF\NTOWN BEFORE, BUT NOT LIKE THIS!\N>> [ CHITTERING ]
+Dialogue: 0,0:05:43.48,0:06:02.73,Default,,0,0,0,,>> Bobo: WHOA!\N>> Six: EXCELLENT TIMING,\NDR. HOLIDAY.
+Dialogue: 0,0:06:02.74,0:06:03.97,Default,,0,0,0,,>> Six: EXCELLENT TIMING,\NDR. HOLIDAY.\N>> Dr. Holiday: I'm not here for
+Dialogue: 0,0:06:03.97,0:06:04.47,Default,,0,0,0,,DR. HOLIDAY.\N>> Dr. Holiday: I'm not here for\Nyou.
+Dialogue: 0,0:06:04.47,0:06:05.70,Default,,0,0,0,,>> Dr. Holiday: I'm not here for\Nyou.\NBUT IF YOU'RE THROUGH FIGHTING
+Dialogue: 0,0:06:05.70,0:06:06.77,Default,,0,0,0,,you.\NBUT IF YOU'RE THROUGH FIGHTING\NWHAT YOU DON'T UNDERSTAND,
+Dialogue: 0,0:06:06.77,0:06:08.77,Default,,0,0,0,,BUT IF YOU'RE THROUGH FIGHTING\NWHAT YOU DON'T UNDERSTAND,\NYOU'RE WELCOME TO HITCH A RIDE.
+Dialogue: 0,0:06:08.77,0:06:24.22,Default,,0,0,0,,>> Rex: WHERE'D THEY GO?\NNOT THAT I'M SORRY TO SEE THEM\NLEAVE.
+Dialogue: 0,0:06:24.22,0:06:25.62,Default,,0,0,0,,NOT THAT I'M SORRY TO SEE THEM\NLEAVE.\N>> Six: RENDEZVOUS WITH THE
+Dialogue: 0,0:06:25.62,0:06:26.75,Default,,0,0,0,,LEAVE.\N>> Six: RENDEZVOUS WITH THE\NKEEP.
+Dialogue: 0,0:06:26.76,0:06:34.07,Default,,0,0,0,,>> Bobo: STILL GOT MORE THAN\NYOU.\N>> Rex: THAT'S WHAT YOU'LL BE
+Dialogue: 0,0:06:34.07,0:06:35.20,Default,,0,0,0,,YOU.\N>> Rex: THAT'S WHAT YOU'LL BE\NTELLING THE GUYS IN THE MOTOR
+Dialogue: 0,0:06:35.20,0:06:36.10,Default,,0,0,0,,>> Rex: THAT'S WHAT YOU'LL BE\NTELLING THE GUYS IN THE MOTOR\NPOOL.
+Dialogue: 0,0:06:36.10,0:06:37.80,Default,,0,0,0,,TELLING THE GUYS IN THE MOTOR\NPOOL.\NI GOT 45, MAN!
+Dialogue: 0,0:06:37.80,0:06:40.50,Default,,0,0,0,,POOL.\NI GOT 45, MAN!\N>> Bobo: 46!
+Dialogue: 0,0:06:40.51,0:06:42.64,Default,,0,0,0,,I GOT 45, MAN!\N>> Bobo: 46!\NWHOA!
+Dialogue: 0,0:06:42.64,0:06:44.04,Default,,0,0,0,,>> Bobo: 46!\NWHOA!\NHA! ONE OF MINE!
+Dialogue: 0,0:06:44.04,0:06:46.88,Default,,0,0,0,,WHOA!\NHA! ONE OF MINE!\NTHAT PUTS ME AT 47, AHEAD BY 2,
+Dialogue: 0,0:06:46.88,0:06:47.25,Default,,0,0,0,,HA! ONE OF MINE!\NTHAT PUTS ME AT 47, AHEAD BY 2,\NBABY.
+Dialogue: 0,0:06:47.25,0:06:48.52,Default,,0,0,0,,THAT PUTS ME AT 47, AHEAD BY 2,\NBABY.\N>> Dr. Holiday: YOU HAVE SIX
+Dialogue: 0,0:06:48.51,0:06:49.84,Default,,0,0,0,,BABY.\N>> Dr. Holiday: YOU HAVE SIX\NHANDS BETWEEN THE BOTH OF YOU.
+Dialogue: 0,0:06:49.85,0:06:51.85,Default,,0,0,0,,>> Dr. Holiday: YOU HAVE SIX\NHANDS BETWEEN THE BOTH OF YOU.\NYOU THINK YOU COULD LEND {\i1}ONE?{\i0}
+Dialogue: 0,0:06:51.85,0:07:07.00,Default,,0,0,0,,{\i1}>> Rex: [ GULPS ]{\i0}\N{\i1}IT LOOKS LIKE A CRICKET ON{\i0}\N{\i1}STEROIDS.{\i0}
+Dialogue: 0,0:07:07.00,0:07:09.00,Default,,0,0,0,,{\i1}IT LOOKS LIKE A CRICKET ON{\i0}\N{\i1}STEROIDS.{\i0}\N{\i1}IF YOU FIND ANY OF{\i0} {\i1}ME{\i0} IN THERE,
+Dialogue: 0,0:07:09.00,0:07:10.07,Default,,0,0,0,,{\i1}STEROIDS.{\i0}\N{\i1}IF YOU FIND ANY OF{\i0} {\i1}ME{\i0} IN THERE,\NI WANT IT BACK.
+Dialogue: 0,0:07:10.07,0:07:11.97,Default,,0,0,0,,{\i1}IF YOU FIND ANY OF{\i0} {\i1}ME{\i0} IN THERE,\NI WANT IT BACK.\N>> Dr. Holiday: IT'S LIKELY AN
+Dialogue: 0,0:07:11.97,0:07:13.97,Default,,0,0,0,,I WANT IT BACK.\N>> Dr. Holiday: IT'S LIKELY AN\NEVO FUSION OF LOCUSTS, TERMITES,
+Dialogue: 0,0:07:13.97,0:07:14.77,Default,,0,0,0,,>> Dr. Holiday: IT'S LIKELY AN\NEVO FUSION OF LOCUSTS, TERMITES,\NAND BEETLES.
+Dialogue: 0,0:07:14.77,0:07:16.40,Default,,0,0,0,,EVO FUSION OF LOCUSTS, TERMITES,\NAND BEETLES.\N>> Six: I'VE LOCATED THE SWARM
+Dialogue: 0,0:07:16.41,0:07:17.84,Default,,0,0,0,,AND BEETLES.\N>> Six: I'VE LOCATED THE SWARM\NIN THE WILDERNESS OF INNER
+Dialogue: 0,0:07:17.84,0:07:18.47,Default,,0,0,0,,>> Six: I'VE LOCATED THE SWARM\NIN THE WILDERNESS OF INNER\NMONGOLIA.
+Dialogue: 0,0:07:18.48,0:07:19.61,Default,,0,0,0,,IN THE WILDERNESS OF INNER\NMONGOLIA.\NTHEY'VE CONGREGATED
+Dialogue: 0,0:07:19.61,0:07:20.78,Default,,0,0,0,,MONGOLIA.\NTHEY'VE CONGREGATED\N200 KILOMETERS SOUTH.
+Dialogue: 0,0:07:20.78,0:07:22.31,Default,,0,0,0,,THEY'VE CONGREGATED\N200 KILOMETERS SOUTH.\N>> Rex: THEY'RE TRAVELING IN A
+Dialogue: 0,0:07:22.31,0:07:23.58,Default,,0,0,0,,200 KILOMETERS SOUTH.\N>> Rex: THEY'RE TRAVELING IN A\NSTRAIGHT LINE.
+Dialogue: 0,0:07:23.58,0:07:26.55,Default,,0,0,0,,>> Rex: THEY'RE TRAVELING IN A\NSTRAIGHT LINE.\N>> Six: THERE'S MORE.
+Dialogue: 0,0:07:26.55,0:07:27.32,Default,,0,0,0,,STRAIGHT LINE.\N>> Six: THERE'S MORE.\N[ BEEPING ]
+Dialogue: 0,0:07:27.32,0:07:28.65,Default,,0,0,0,,>> Six: THERE'S MORE.\N[ BEEPING ]\N>> Dr. Holiday: THEY'RE
+Dialogue: 0,0:07:28.65,0:07:30.15,Default,,0,0,0,,[ BEEPING ]\N>> Dr. Holiday: THEY'RE\NATTRACTED BY THE CITY'S HIGH
+Dialogue: 0,0:07:30.16,0:07:31.29,Default,,0,0,0,,>> Dr. Holiday: THEY'RE\NATTRACTED BY THE CITY'S HIGH\NMETAL CONTENT.
+Dialogue: 0,0:07:31.29,0:07:33.42,Default,,0,0,0,,ATTRACTED BY THE CITY'S HIGH\NMETAL CONTENT.\N>> Six: 100 MILLION TONS OF
+Dialogue: 0,0:07:33.43,0:07:35.13,Default,,0,0,0,,METAL CONTENT.\N>> Six: 100 MILLION TONS OF\NSTEEL.
+Dialogue: 0,0:07:35.13,0:07:37.33,Default,,0,0,0,,>> Six: 100 MILLION TONS OF\NSTEEL.\N>> Rex: 15 MILLION PEOPLE.
+Dialogue: 0,0:07:37.33,0:07:46.54,Default,,0,0,0,,>> White Knight: Report.\N>> Six: THE SWARM HAS\NCONGREGATED UNDERGROUND.
+Dialogue: 0,0:07:46.54,0:07:48.07,Default,,0,0,0,,>> Six: THE SWARM HAS\NCONGREGATED UNDERGROUND.\N>> Dr. Holiday: BASED ON THE LOW
+Dialogue: 0,0:07:48.07,0:07:49.57,Default,,0,0,0,,CONGREGATED UNDERGROUND.\N>> Dr. Holiday: BASED ON THE LOW\NHEAT SIGNATURE, THEY'VE ENTERED
+Dialogue: 0,0:07:49.58,0:07:50.88,Default,,0,0,0,,>> Dr. Holiday: BASED ON THE LOW\NHEAT SIGNATURE, THEY'VE ENTERED\NA DORMANT PHASE, LIKELY TO
+Dialogue: 0,0:07:50.88,0:07:51.81,Default,,0,0,0,,HEAT SIGNATURE, THEY'VE ENTERED\NA DORMANT PHASE, LIKELY TO\NPROCESS THEIR LUNCH.
+Dialogue: 0,0:07:51.81,0:07:53.21,Default,,0,0,0,,A DORMANT PHASE, LIKELY TO\NPROCESS THEIR LUNCH.\N>> Six: I'LL NEED REINFORCEMENTS
+Dialogue: 0,0:07:53.21,0:07:54.24,Default,,0,0,0,,PROCESS THEIR LUNCH.\N>> Six: I'LL NEED REINFORCEMENTS\NFROM OUR INTERNATIONAL
+Dialogue: 0,0:07:54.25,0:07:54.68,Default,,0,0,0,,>> Six: I'LL NEED REINFORCEMENTS\NFROM OUR INTERNATIONAL\NDIVISIONS.
+Dialogue: 0,0:07:54.68,0:07:55.71,Default,,0,0,0,,FROM OUR INTERNATIONAL\NDIVISIONS.\N>> White Knight: AS A FALLBACK
+Dialogue: 0,0:07:55.71,0:07:56.18,Default,,0,0,0,,DIVISIONS.\N>> White Knight: AS A FALLBACK\NONLY.
+Dialogue: 0,0:07:56.18,0:07:57.78,Default,,0,0,0,,>> White Knight: AS A FALLBACK\NONLY.\NI'VE BEEN GIVEN AUTHORIZATION
+Dialogue: 0,0:07:57.78,0:07:59.01,Default,,0,0,0,,ONLY.\NI'VE BEEN GIVEN AUTHORIZATION\NFOR A MORE...
+Dialogue: 0,0:07:59.02,0:08:00.05,Default,,0,0,0,,I'VE BEEN GIVEN AUTHORIZATION\NFOR A MORE...\NDIRECT APPROACH.
+Dialogue: 0,0:08:00.05,0:08:01.42,Default,,0,0,0,,FOR A MORE...\NDIRECT APPROACH.\N>> Six: BLEACH PROTOCOL.
+Dialogue: 0,0:08:01.42,0:08:02.89,Default,,0,0,0,,DIRECT APPROACH.\N>> Six: BLEACH PROTOCOL.\N>> White Knight: We have a
+Dialogue: 0,0:08:02.89,0:08:04.42,Default,,0,0,0,,>> Six: BLEACH PROTOCOL.\N>> White Knight: We have a\Nlast-stand device primed and
+Dialogue: 0,0:08:04.42,0:08:04.72,Default,,0,0,0,,>> White Knight: We have a\Nlast-stand device primed and\Nready.
+Dialogue: 0,0:08:04.72,0:08:05.65,Default,,0,0,0,,last-stand device primed and\Nready.\N>> Dr. Holiday: YOU CAN'T BE
+Dialogue: 0,0:08:05.66,0:08:06.03,Default,,0,0,0,,ready.\N>> Dr. Holiday: YOU CAN'T BE\NSERIOUS!
+Dialogue: 0,0:08:06.02,0:08:06.75,Default,,0,0,0,,>> Dr. Holiday: YOU CAN'T BE\NSERIOUS!\N>> Six: THEY'RE IN AN
+Dialogue: 0,0:08:06.76,0:08:07.99,Default,,0,0,0,,SERIOUS!\N>> Six: THEY'RE IN AN\NUNPOPULATED AREA, DOCTOR.
+Dialogue: 0,0:08:07.99,0:08:09.29,Default,,0,0,0,,>> Six: THEY'RE IN AN\NUNPOPULATED AREA, DOCTOR.\N>> Dr. Holiday: AND IF THAT
+Dialogue: 0,0:08:09.29,0:08:09.82,Default,,0,0,0,,UNPOPULATED AREA, DOCTOR.\N>> Dr. Holiday: AND IF THAT\NCHANGES?
+Dialogue: 0,0:08:09.83,0:08:11.16,Default,,0,0,0,,>> Dr. Holiday: AND IF THAT\NCHANGES?\N>> White Knight: Make sure it
+Dialogue: 0,0:08:11.16,0:08:11.69,Default,,0,0,0,,CHANGES?\N>> White Knight: Make sure it\Ndoesn't.
+Dialogue: 0,0:08:11.70,0:08:13.43,Default,,0,0,0,,>> White Knight: Make sure it\Ndoesn't.\NWe activate in one hour.
+Dialogue: 0,0:08:13.43,0:08:15.56,Default,,0,0,0,,doesn't.\NWe activate in one hour.\N>> Dr. Holiday: IT'S LIKE USING
+Dialogue: 0,0:08:15.57,0:08:16.34,Default,,0,0,0,,We activate in one hour.\N>> Dr. Holiday: IT'S LIKE USING\NPESTICIDES.
+Dialogue: 0,0:08:16.34,0:08:17.94,Default,,0,0,0,,>> Dr. Holiday: IT'S LIKE USING\NPESTICIDES.\NYOU MAY KILL A FEW ANTS, BUT
+Dialogue: 0,0:08:17.94,0:08:19.74,Default,,0,0,0,,PESTICIDES.\NYOU MAY KILL A FEW ANTS, BUT\NLATER GENERATIONS COME BACK EVEN
+Dialogue: 0,0:08:19.74,0:08:20.47,Default,,0,0,0,,YOU MAY KILL A FEW ANTS, BUT\NLATER GENERATIONS COME BACK EVEN\NSTRONGER.
+Dialogue: 0,0:08:20.47,0:08:22.34,Default,,0,0,0,,LATER GENERATIONS COME BACK EVEN\NSTRONGER.\NI HAVE SCIENCE TO BACK ME UP ON
+Dialogue: 0,0:08:22.34,0:08:22.91,Default,,0,0,0,,STRONGER.\NI HAVE SCIENCE TO BACK ME UP ON\NTHIS.
+Dialogue: 0,0:08:22.91,0:08:24.38,Default,,0,0,0,,I HAVE SCIENCE TO BACK ME UP ON\NTHIS.\N>> Rex: I DON'T KNOW, DOC.
+Dialogue: 0,0:08:24.38,0:08:26.05,Default,,0,0,0,,THIS.\N>> Rex: I DON'T KNOW, DOC.\NSOMETIMES YOU GOT TO SAY,
+Dialogue: 0,0:08:26.04,0:08:26.91,Default,,0,0,0,,>> Rex: I DON'T KNOW, DOC.\NSOMETIMES YOU GOT TO SAY,\N"NUKE 'EM."
+Dialogue: 0,0:08:26.91,0:08:28.84,Default,,0,0,0,,SOMETIMES YOU GOT TO SAY,\N"NUKE 'EM."\N>> Six: FORCED-PLASMA CASCADE.
+Dialogue: 0,0:08:28.85,0:08:30.85,Default,,0,0,0,,"NUKE 'EM."\N>> Six: FORCED-PLASMA CASCADE.\N>> Rex: TRY WORKING {\i1}THAT{\i0} INTO A
+Dialogue: 0,0:08:30.85,0:08:31.62,Default,,0,0,0,,>> Six: FORCED-PLASMA CASCADE.\N>> Rex: TRY WORKING {\i1}THAT{\i0} INTO A\NCATCHPHRASE.
+Dialogue: 0,0:08:31.62,0:08:33.22,Default,,0,0,0,,>> Rex: TRY WORKING {\i1}THAT{\i0} INTO A\NCATCHPHRASE.\N>> Dr. Holiday: A BETTER WAY IS
+Dialogue: 0,0:08:33.22,0:08:34.85,Default,,0,0,0,,CATCHPHRASE.\N>> Dr. Holiday: A BETTER WAY IS\NTO USE THE CREATURE'S BIOLOGICAL
+Dialogue: 0,0:08:34.85,0:08:35.95,Default,,0,0,0,,>> Dr. Holiday: A BETTER WAY IS\NTO USE THE CREATURE'S BIOLOGICAL\NRESPONSES AGAINST IT.
+Dialogue: 0,0:08:35.95,0:08:37.28,Default,,0,0,0,,TO USE THE CREATURE'S BIOLOGICAL\NRESPONSES AGAINST IT.\N>> Rex: YOU MEAN THE STICKY
+Dialogue: 0,0:08:37.29,0:08:37.82,Default,,0,0,0,,RESPONSES AGAINST IT.\N>> Rex: YOU MEAN THE STICKY\NHORMONE?
+Dialogue: 0,0:08:37.82,0:08:39.15,Default,,0,0,0,,>> Rex: YOU MEAN THE STICKY\NHORMONE?\N>> Dr. Holiday: PHEROMONE.
+Dialogue: 0,0:08:39.16,0:08:40.26,Default,,0,0,0,,HORMONE?\N>> Dr. Holiday: PHEROMONE.\NI JUST NEED A SAMPLE.
+Dialogue: 0,0:08:40.26,0:08:41.79,Default,,0,0,0,,>> Dr. Holiday: PHEROMONE.\NI JUST NEED A SAMPLE.\NTHE CREATURES SEEM TO USE IT TO
+Dialogue: 0,0:08:41.79,0:08:43.16,Default,,0,0,0,,I JUST NEED A SAMPLE.\NTHE CREATURES SEEM TO USE IT TO\NTAG OBJECTS OF HIGH METAL
+Dialogue: 0,0:08:43.16,0:08:43.63,Default,,0,0,0,,THE CREATURES SEEM TO USE IT TO\NTAG OBJECTS OF HIGH METAL\NCONTENT.
+Dialogue: 0,0:08:43.63,0:08:44.96,Default,,0,0,0,,TAG OBJECTS OF HIGH METAL\NCONTENT.\N>> Rex: GET 'EM FROM YOUR STINKY
+Dialogue: 0,0:08:44.96,0:08:45.39,Default,,0,0,0,,CONTENT.\N>> Rex: GET 'EM FROM YOUR STINKY\NFRIEND.
+Dialogue: 0,0:08:45.40,0:08:46.67,Default,,0,0,0,,>> Rex: GET 'EM FROM YOUR STINKY\NFRIEND.\N>> Dr. Holiday: IT BREAKS DOWN
+Dialogue: 0,0:08:46.67,0:08:47.34,Default,,0,0,0,,FRIEND.\N>> Dr. Holiday: IT BREAKS DOWN\NTOO QUICKLY.
+Dialogue: 0,0:08:47.33,0:08:48.70,Default,,0,0,0,,>> Dr. Holiday: IT BREAKS DOWN\NTOO QUICKLY.\NIT HAS TO BE EXTRACTED FROM A
+Dialogue: 0,0:08:48.70,0:08:49.87,Default,,0,0,0,,TOO QUICKLY.\NIT HAS TO BE EXTRACTED FROM A\NLIVING SPECIMEN.
+Dialogue: 0,0:08:49.87,0:08:51.70,Default,,0,0,0,,IT HAS TO BE EXTRACTED FROM A\NLIVING SPECIMEN.\NI JUST NEED SOMEONE TO GO INTO
+Dialogue: 0,0:08:51.70,0:08:53.70,Default,,0,0,0,,LIVING SPECIMEN.\NI JUST NEED SOMEONE TO GO INTO\NTHE NEST AND...
+Dialogue: 0,0:08:53.71,0:09:05.25,Default,,0,0,0,,>> Rex: [ SIGHS ]\N>> Bobo: {\i1}THERE'S{\i0} YOUR BIOLOGICAL\NRESPONSE RIGHT THERE.
+Dialogue: 0,0:09:05.25,0:09:24.17,Default,,0,0,0,,>> Rex: UGH.\NI'M SUCH A WUSS.\NIn position, Doc.
+Dialogue: 0,0:09:24.17,0:09:25.54,Default,,0,0,0,,I'M SUCH A WUSS.\NIn position, Doc.\N>> Dr. Holiday: I made it from
+Dialogue: 0,0:09:25.54,0:09:26.54,Default,,0,0,0,,In position, Doc.\N>> Dr. Holiday: I made it from\Nnon-metallic polymer
+Dialogue: 0,0:09:26.54,0:09:28.07,Default,,0,0,0,,>> Dr. Holiday: I made it from\Nnon-metallic polymer\Nconductants like the comlink
+Dialogue: 0,0:09:28.07,0:09:28.77,Default,,0,0,0,,non-metallic polymer\Nconductants like the comlink\Nand the --
+Dialogue: 0,0:09:28.77,0:09:29.97,Default,,0,0,0,,conductants like the comlink\Nand the --\N>> Rex: ROPE?
+Dialogue: 0,0:09:29.98,0:09:30.78,Default,,0,0,0,,and the --\N>> Rex: ROPE?\NKINDA LOW-TECH.
+Dialogue: 0,0:09:30.78,0:09:32.18,Default,,0,0,0,,>> Rex: ROPE?\NKINDA LOW-TECH.\N>> Dr. Holiday: YOU CAN'T BUILD
+Dialogue: 0,0:09:32.18,0:09:32.75,Default,,0,0,0,,KINDA LOW-TECH.\N>> Dr. Holiday: YOU CAN'T BUILD\NOUT, REX.
+Dialogue: 0,0:09:32.74,0:09:34.01,Default,,0,0,0,,>> Dr. Holiday: YOU CAN'T BUILD\NOUT, REX.\NANY METAL COULD TRIGGER THE
+Dialogue: 0,0:09:34.01,0:09:35.24,Default,,0,0,0,,OUT, REX.\NANY METAL COULD TRIGGER THE\NBUGS' REFLEXIVE RESPONSE.
+Dialogue: 0,0:09:35.25,0:09:36.68,Default,,0,0,0,,ANY METAL COULD TRIGGER THE\NBUGS' REFLEXIVE RESPONSE.\N>> Rex: But I'm full of little
+Dialogue: 0,0:09:36.68,0:09:37.51,Default,,0,0,0,,BUGS' REFLEXIVE RESPONSE.\N>> Rex: But I'm full of little\Nmetal machines!
+Dialogue: 0,0:09:37.52,0:09:39.05,Default,,0,0,0,,>> Rex: But I'm full of little\Nmetal machines!\N>> Dr. Holiday: YOUR NANITES ARE
+Dialogue: 0,0:09:39.05,0:09:40.42,Default,,0,0,0,,metal machines!\N>> Dr. Holiday: YOUR NANITES ARE\NTOO SMALL, TOO DISPERSED.
+Dialogue: 0,0:09:40.42,0:09:41.72,Default,,0,0,0,,>> Dr. Holiday: YOUR NANITES ARE\NTOO SMALL, TOO DISPERSED.\NTHEY WON'T DETECT THEM...
+Dialogue: 0,0:09:41.72,0:09:42.42,Default,,0,0,0,,TOO SMALL, TOO DISPERSED.\NTHEY WON'T DETECT THEM...\NI think.
+Dialogue: 0,0:09:42.42,0:09:44.22,Default,,0,0,0,,THEY WON'T DETECT THEM...\NI think.\N>> Rex: INTO THE NEST WITH NO
+Dialogue: 0,0:09:44.22,0:09:44.72,Default,,0,0,0,,I think.\N>> Rex: INTO THE NEST WITH NO\NPOWERS.
+Dialogue: 0,0:09:44.72,0:09:46.29,Default,,0,0,0,,>> Rex: INTO THE NEST WITH NO\NPOWERS.\NTHANKS FOR SAVING THAT FOR LAST,
+Dialogue: 0,0:09:46.29,0:09:47.36,Default,,0,0,0,,POWERS.\NTHANKS FOR SAVING THAT FOR LAST,\NDOC.
+Dialogue: 0,0:09:47.36,0:10:00.24,Default,,0,0,0,,>> [ ROARS ]\N>> Rex: AAH!\NNO POWERS.
+Dialogue: 0,0:10:00.24,0:10:02.24,Default,,0,0,0,,>> Rex: AAH!\NNO POWERS.\NREMEMBER, NO POWERS.
+Dialogue: 0,0:10:02.24,0:10:18.82,Default,,0,0,0,,>> Dr. Holiday: Rex, what do you\Nsee?\N>> Rex: THEY'RE...I DON'T KNOW,
+Dialogue: 0,0:10:18.82,0:10:21.45,Default,,0,0,0,,see?\N>> Rex: THEY'RE...I DON'T KNOW,\NDIVIDING, SPLITTING IN TWO.
+Dialogue: 0,0:10:21.46,0:10:22.76,Default,,0,0,0,,>> Rex: THEY'RE...I DON'T KNOW,\NDIVIDING, SPLITTING IN TWO.\N>> Dr. Holiday: Mitosis.
+Dialogue: 0,0:10:22.76,0:10:23.99,Default,,0,0,0,,DIVIDING, SPLITTING IN TWO.\N>> Dr. Holiday: Mitosis.\NThat's why they've been
+Dialogue: 0,0:10:24.00,0:10:25.50,Default,,0,0,0,,>> Dr. Holiday: Mitosis.\NThat's why they've been\Ncollecting the metals, to
+Dialogue: 0,0:10:25.50,0:10:30.74,Default,,0,0,0,,That's why they've been\Ncollecting the metals, to\Ngenerate duplicates!
+Dialogue: 0,0:10:30.74,0:10:33.24,Default,,0,0,0,,collecting the metals, to\Ngenerate duplicates!\N>> Rex: HMM.
+Dialogue: 0,0:10:33.24,0:10:36.64,Default,,0,0,0,,generate duplicates!\N>> Rex: HMM.\NHUH?
+Dialogue: 0,0:10:36.64,0:10:39.01,Default,,0,0,0,,>> Rex: HMM.\NHUH?\NHMM.
+Dialogue: 0,0:10:39.01,0:10:44.45,Default,,0,0,0,,HUH?\NHMM.\NNAH.
+Dialogue: 0,0:10:44.45,0:10:47.99,Default,,0,0,0,,HMM.\NNAH.\N[ GRUNTING ]
+Dialogue: 0,0:10:47.99,0:10:49.82,Default,,0,0,0,,NAH.\N[ GRUNTING ]\N>> [ CHITTERING ]
+Dialogue: 0,0:10:49.82,0:10:50.62,Default,,0,0,0,,[ GRUNTING ]\N>> [ CHITTERING ]\N>> Rex: UGH!
+Dialogue: 0,0:10:50.62,0:10:51.39,Default,,0,0,0,,>> [ CHITTERING ]\N>> Rex: UGH!\NDIS...
+Dialogue: 0,0:10:51.39,0:10:52.46,Default,,0,0,0,,>> Rex: UGH!\NDIS...\N[ COUGHS ]
+Dialogue: 0,0:10:52.46,0:10:53.36,Default,,0,0,0,,DIS...\N[ COUGHS ]\N...GUS...
+Dialogue: 0,0:10:53.36,0:10:54.29,Default,,0,0,0,,[ COUGHS ]\N...GUS...\N[ COUGHS ]
+Dialogue: 0,0:10:54.29,0:10:55.36,Default,,0,0,0,,...GUS...\N[ COUGHS ]\N...TING!
+Dialogue: 0,0:10:55.36,0:10:56.13,Default,,0,0,0,,[ COUGHS ]\N...TING!\NHUH?
+Dialogue: 0,0:10:56.13,0:10:57.60,Default,,0,0,0,,...TING!\NHUH?\N>> [ CHITTERING ]
+Dialogue: 0,0:10:57.60,0:10:59.13,Default,,0,0,0,,HUH?\N>> [ CHITTERING ]\N>> Dr. Holiday: Rex?
+Dialogue: 0,0:10:59.13,0:11:00.60,Default,,0,0,0,,>> [ CHITTERING ]\N>> Dr. Holiday: Rex?\N>> Rex: SMALL PROBLEM, DOC.
+Dialogue: 0,0:11:00.60,0:11:02.53,Default,,0,0,0,,>> Dr. Holiday: Rex?\N>> Rex: SMALL PROBLEM, DOC.\NI THINK I SMELL LIKE LUNCH.
+Dialogue: 0,0:11:06.97,0:11:10.51,Default,,0,0,0,,[ RUMBLING ]\N>> Rex: {\i1}VáMONOS!{\i0}
+Dialogue: 0,0:11:10.51,0:11:22.42,Default,,0,0,0,,{\i1}AAAAH!{\i0}
+Dialogue: 0,0:11:22.42,0:11:54.95,Default,,0,0,0,,{\i1}WHOA!{\i0}\N{\i1}[ GASPS ]{\i0}\N{\i1}[ GASPS ]{\i0}
+Dialogue: 0,0:11:54.95,0:12:01.72,Default,,0,0,0,,{\i1}[ GASPS ]{\i0}\N{\i1}[ GASPS ]{\i0}\N{\i1}[ INHALES DEEPLY ]{\i0}
+Dialogue: 0,0:12:01.73,0:12:04.46,Default,,0,0,0,,{\i1}[ GASPS ]{\i0}\N{\i1}[ INHALES DEEPLY ]{\i0}\N{\i1}[ Thinking ] GOT TO STAY UNDER.{\i0}
+Dialogue: 0,0:12:04.46,0:12:06.63,Default,,0,0,0,,{\i1}[ INHALES DEEPLY ]{\i0}\N{\i1}[ Thinking ] GOT TO STAY UNDER.{\i0}\N{\i1}NOT SURE I CAN...{\i0}
+Dialogue: 0,0:12:06.63,0:12:08.63,Default,,0,0,0,,{\i1}[ Thinking ] GOT TO STAY UNDER.{\i0}\N{\i1}NOT SURE I CAN...{\i0}\N{\i1}MAKE IT.{\i0}
+Dialogue: 0,0:12:08.63,0:12:30.72,Default,,0,0,0,,{\i1}[ HEARTBEAT FADING ]{\i0}\N{\i1}[ HEARTBEAT STOPS ]{\i0}
+Dialogue: 0,0:12:30.72,0:12:46.27,Default,,0,0,0,,{\i1}[ HEARTBEAT RESUMES ]{\i0}\N{\i1}[ GASPS ]{\i0}\N{\i1}>> Dr. Holiday: REX, YOU'RE ALL{\i0}
+Dialogue: 0,0:12:46.27,0:12:46.77,Default,,0,0,0,,{\i1}[ GASPS ]{\i0}\N{\i1}>> Dr. Holiday: REX, YOU'RE ALL{\i0}\N{\i1}RIGHT.{\i0}
+Dialogue: 0,0:12:46.77,0:12:47.87,Default,,0,0,0,,{\i1}>> Dr. Holiday: REX, YOU'RE ALL{\i0}\N{\i1}RIGHT.{\i0}\N{\i1}>> Rex: WHAT...{\i0}
+Dialogue: 0,0:12:47.87,0:12:48.70,Default,,0,0,0,,{\i1}RIGHT.{\i0}\N{\i1}>> Rex: WHAT...{\i0}\N{\i1}[ GROANS ]{\i0}
+Dialogue: 0,0:12:48.71,0:12:49.34,Default,,0,0,0,,{\i1}>> Rex: WHAT...{\i0}\N{\i1}[ GROANS ]{\i0}\N{\i1}WHAT HAPPENED?{\i0}
+Dialogue: 0,0:12:49.34,0:12:50.51,Default,,0,0,0,,{\i1}[ GROANS ]{\i0}\N{\i1}WHAT HAPPENED?{\i0}\N{\i1}>> Dr. Holiday: WE PULLED YOU{\i0}
+Dialogue: 0,0:12:50.51,0:12:51.18,Default,,0,0,0,,{\i1}WHAT HAPPENED?{\i0}\N{\i1}>> Dr. Holiday: WE PULLED YOU{\i0}\N{\i1}FROM THE RIVER.{\i0}
+Dialogue: 0,0:12:51.18,0:12:52.25,Default,,0,0,0,,{\i1}>> Dr. Holiday: WE PULLED YOU{\i0}\N{\i1}FROM THE RIVER.{\i0}\N{\i1}IT'S A MIRACLE YOU'RE STILL{\i0}
+Dialogue: 0,0:12:52.24,0:12:52.74,Default,,0,0,0,,{\i1}FROM THE RIVER.{\i0}\N{\i1}IT'S A MIRACLE YOU'RE STILL{\i0}\N{\i1}ALIVE.{\i0}
+Dialogue: 0,0:12:52.74,0:12:54.47,Default,,0,0,0,,{\i1}IT'S A MIRACLE YOU'RE STILL{\i0}\N{\i1}ALIVE.{\i0}\N{\i1}NO ONE SHOULD HAVE SURVIVED THAT{\i0}
+Dialogue: 0,0:12:54.48,0:12:54.91,Default,,0,0,0,,{\i1}ALIVE.{\i0}\N{\i1}NO ONE SHOULD HAVE SURVIVED THAT{\i0}\N{\i1}LONG.{\i0}
+Dialogue: 0,0:12:54.91,0:12:56.48,Default,,0,0,0,,{\i1}NO ONE SHOULD HAVE SURVIVED THAT{\i0}\N{\i1}LONG.{\i0}\N{\i1}>> Rex: MY LIFE FLASHED BEFORE{\i0}
+Dialogue: 0,0:12:56.48,0:12:59.62,Default,,0,0,0,,{\i1}LONG.{\i0}\N{\i1}>> Rex: MY LIFE FLASHED BEFORE{\i0}\N{\i1}ME, DOC, IN HIGH-DEF.{\i0}
+Dialogue: 0,0:12:59.62,0:13:01.75,Default,,0,0,0,,{\i1}>> Rex: MY LIFE FLASHED BEFORE{\i0}\N{\i1}ME, DOC, IN HIGH-DEF.{\i0}\N{\i1}UM, I'M SORRY I DIDN'T GET YOUR{\i0}
+Dialogue: 0,0:13:01.75,0:13:02.48,Default,,0,0,0,,{\i1}ME, DOC, IN HIGH-DEF.{\i0}\N{\i1}UM, I'M SORRY I DIDN'T GET YOUR{\i0}\N{\i1}SAMPLE.{\i0}
+Dialogue: 0,0:13:02.49,0:13:04.56,Default,,0,0,0,,{\i1}UM, I'M SORRY I DIDN'T GET YOUR{\i0}\N{\i1}SAMPLE.{\i0}\N{\i1}>> Dr. Holiday: I'M SORRY, TOO.{\i0}
+Dialogue: 0,0:13:04.56,0:13:05.73,Default,,0,0,0,,{\i1}SAMPLE.{\i0}\N{\i1}>> Dr. Holiday: I'M SORRY, TOO.{\i0}\N{\i1}HOLIDAY TO SIX.{\i0}
+Dialogue: 0,0:13:05.72,0:13:06.65,Default,,0,0,0,,{\i1}>> Dr. Holiday: I'M SORRY, TOO.{\i0}\N{\i1}HOLIDAY TO SIX.{\i0}\N{\i1}HE'S AWAKE.{\i0}
+Dialogue: 0,0:13:06.66,0:13:07.86,Default,,0,0,0,,{\i1}HOLIDAY TO SIX.{\i0}\N{\i1}HE'S AWAKE.{\i0}\N{\i1}>> Six: I'll be there shortly.{\i0}
+Dialogue: 0,0:13:07.86,0:13:08.76,Default,,0,0,0,,{\i1}HE'S AWAKE.{\i0}\N{\i1}>> Six: I'll be there shortly.{\i0}\N{\i1}We're in countdown to{\i0}
+Dialogue: 0,0:13:08.76,0:13:09.36,Default,,0,0,0,,{\i1}>> Six: I'll be there shortly.{\i0}\N{\i1}We're in countdown to{\i0}\N{\i1}detonation.{\i0}
+Dialogue: 0,0:13:09.36,0:13:10.53,Default,,0,0,0,,{\i1}We're in countdown to{\i0}\N{\i1}detonation.{\i0}\N{\i1}>> Dr. Holiday: [ SIGHS ]{\i0}
+Dialogue: 0,0:13:10.53,0:13:11.60,Default,,0,0,0,,{\i1}detonation.{\i0}\N{\i1}>> Dr. Holiday: [ SIGHS ]{\i0}\N{\i1}"JUST NUKE 'EM," RIGHT?{\i0}
+Dialogue: 0,0:13:11.60,0:13:13.00,Default,,0,0,0,,{\i1}>> Dr. Holiday: [ SIGHS ]{\i0}\N{\i1}"JUST NUKE 'EM," RIGHT?{\i0}\N{\i1}>> Rex: THERE'S NO WAY TO FIGHT{\i0}
+Dialogue: 0,0:13:13.00,0:13:14.20,Default,,0,0,0,,{\i1}"JUST NUKE 'EM," RIGHT?{\i0}\N{\i1}>> Rex: THERE'S NO WAY TO FIGHT{\i0}\N{\i1}THESE THINGS, DOC.{\i0}
+Dialogue: 0,0:13:14.20,0:13:15.00,Default,,0,0,0,,{\i1}>> Rex: THERE'S NO WAY TO FIGHT{\i0}\N{\i1}THESE THINGS, DOC.{\i0}\N{\i1}[ GROANS ]{\i0}
+Dialogue: 0,0:13:15.00,0:13:16.43,Default,,0,0,0,,{\i1}THESE THINGS, DOC.{\i0}\N{\i1}[ GROANS ]{\i0}\N{\i1}I GOT TO GET UP THERE.{\i0}
+Dialogue: 0,0:13:16.43,0:13:17.46,Default,,0,0,0,,{\i1}[ GROANS ]{\i0}\N{\i1}I GOT TO GET UP THERE.{\i0}\N{\i1}HUH?{\i0}
+Dialogue: 0,0:13:17.47,0:13:18.24,Default,,0,0,0,,{\i1}I GOT TO GET UP THERE.{\i0}\N{\i1}HUH?{\i0}\N{\i1}[ GASPS ]{\i0}
+Dialogue: 0,0:13:18.24,0:13:19.71,Default,,0,0,0,,{\i1}HUH?{\i0}\N{\i1}[ GASPS ]{\i0}\N{\i1}UH...{\i0}
+Dialogue: 0,0:13:19.70,0:13:20.53,Default,,0,0,0,,{\i1}[ GASPS ]{\i0}\N{\i1}UH...{\i0}\N{\i1}WHERE'S MY CLOTHES?{\i0}
+Dialogue: 0,0:13:20.54,0:13:21.51,Default,,0,0,0,,{\i1}UH...{\i0}\N{\i1}WHERE'S MY CLOTHES?{\i0}\N{\i1}>> Dr. Holiday: SORRY.{\i0}
+Dialogue: 0,0:13:21.51,0:13:22.58,Default,,0,0,0,,{\i1}WHERE'S MY CLOTHES?{\i0}\N{\i1}>> Dr. Holiday: SORRY.{\i0}\N{\i1}I HAD TO QUARANTINE THEM.{\i0}
+Dialogue: 0,0:13:22.57,0:13:23.74,Default,,0,0,0,,{\i1}>> Dr. Holiday: SORRY.{\i0}\N{\i1}I HAD TO QUARANTINE THEM.{\i0}\N{\i1}THERE'S A CHANCE I CAN STILL{\i0}
+Dialogue: 0,0:13:23.74,0:13:24.94,Default,,0,0,0,,{\i1}I HAD TO QUARANTINE THEM.{\i0}\N{\i1}THERE'S A CHANCE I CAN STILL{\i0}\N{\i1}SALVAGE SOME OF THE PHEROMONE{\i0}
+Dialogue: 0,0:13:24.94,0:13:26.27,Default,,0,0,0,,{\i1}THERE'S A CHANCE I CAN STILL{\i0}\N{\i1}SALVAGE SOME OF THE PHEROMONE{\i0}\N{\i1}COMPOUND THEY SPRAYED ON YOU.{\i0}
+Dialogue: 0,0:13:26.28,0:13:26.98,Default,,0,0,0,,{\i1}SALVAGE SOME OF THE PHEROMONE{\i0}\N{\i1}COMPOUND THEY SPRAYED ON YOU.{\i0}\N{\i1}>> Rex: WAIT.{\i0}
+Dialogue: 0,0:13:26.98,0:13:28.08,Default,,0,0,0,,{\i1}COMPOUND THEY SPRAYED ON YOU.{\i0}\N{\i1}>> Rex: WAIT.{\i0}\N{\i1}YOU MEAN, YOU SAW ME --{\i0}
+Dialogue: 0,0:13:28.08,0:13:29.31,Default,,0,0,0,,{\i1}>> Rex: WAIT.{\i0}\N{\i1}YOU MEAN, YOU SAW ME --{\i0}\N{\i1}>> Dr. Holiday: [ SCOFFS ]{\i0}
+Dialogue: 0,0:13:29.31,0:13:29.94,Default,,0,0,0,,{\i1}YOU MEAN, YOU SAW ME --{\i0}\N{\i1}>> Dr. Holiday: [ SCOFFS ]{\i0}\N{\i1}OH, PLEASE.{\i0}
+Dialogue: 0,0:13:29.95,0:13:32.92,Default,,0,0,0,,{\i1}>> Dr. Holiday: [ SCOFFS ]{\i0}\N{\i1}OH, PLEASE.{\i0}\N{\i1}I'M A DOCTOR.{\i0}
+Dialogue: 0,0:13:32.92,0:13:37.22,Default,,0,0,0,,{\i1}OH, PLEASE.{\i0}\N{\i1}I'M A DOCTOR.{\i0}\N{\i1}MOTORCYCLES, HUH?{\i0}
+Dialogue: 0,0:13:37.22,0:13:39.39,Default,,0,0,0,,{\i1}I'M A DOCTOR.{\i0}\N{\i1}MOTORCYCLES, HUH?{\i0}\N{\i1}>> Rex: OHHHH.{\i0}
+Dialogue: 0,0:13:39.39,0:13:45.69,Default,,0,0,0,,{\i1}>> Bobo: WELCOME BACK FROM THE{\i0}\N{\i1}LIGHT.{\i0}\N{\i1}NICE BATHROBE.{\i0}
+Dialogue: 0,0:13:45.70,0:13:55.01,Default,,0,0,0,,{\i1}>> Six: EVACUATION OF THE AREA{\i0}\N{\i1}IS COMPLETE, AND THE SECRETARY{\i0}\N{\i1}CONFIRMS AUTHORIZATION TO{\i0}
+Dialogue: 0,0:13:55.01,0:13:55.54,Default,,0,0,0,,{\i1}IS COMPLETE, AND THE SECRETARY{\i0}\N{\i1}CONFIRMS AUTHORIZATION TO{\i0}\N{\i1}STRIKE.{\i0}
+Dialogue: 0,0:13:55.54,0:13:56.67,Default,,0,0,0,,{\i1}CONFIRMS AUTHORIZATION TO{\i0}\N{\i1}STRIKE.{\i0}\N{\i1}COMMENCING COUNTDOWN.{\i0}
+Dialogue: 0,0:13:56.68,0:13:58.08,Default,,0,0,0,,{\i1}STRIKE.{\i0}\N{\i1}COMMENCING COUNTDOWN.{\i0}\N{\i1}>> White Knight: INITIATING{\i0}
+Dialogue: 0,0:13:58.08,0:13:59.65,Default,,0,0,0,,{\i1}COMMENCING COUNTDOWN.{\i0}\N{\i1}>> White Knight: INITIATING{\i0}\N{\i1}BLEACH PROTOCOL IN T-MINUS{\i0}
+Dialogue: 0,0:13:59.64,0:14:04.11,Default,,0,0,0,,{\i1}>> White Knight: INITIATING{\i0}\N{\i1}BLEACH PROTOCOL IN T-MINUS{\i0}\N{\i1}10...9...8...7...6...{\i0}
+Dialogue: 0,0:14:04.12,0:14:04.79,Default,,0,0,0,,{\i1}BLEACH PROTOCOL IN T-MINUS{\i0}\N{\i1}10...9...8...7...6...{\i0}\N{\i1}>> [ CHITTERING ]{\i0}
+Dialogue: 0,0:14:04.78,0:14:07.75,Default,,0,0,0,,{\i1}10...9...8...7...6...{\i0}\N{\i1}>> [ CHITTERING ]{\i0}\N{\i1}>> White Knight: ...5...4...3...{\i0}
+Dialogue: 0,0:14:07.75,0:14:10.32,Default,,0,0,0,,{\i1}>> [ CHITTERING ]{\i0}\N{\i1}>> White Knight: ...5...4...3...{\i0}\N{\i1}2...1.{\i0}
+Dialogue: 0,0:14:10.32,0:14:11.59,Default,,0,0,0,,{\i1}>> White Knight: ...5...4...3...{\i0}\N{\i1}2...1.{\i0}\N{\i1}INITIATE.{\i0}
+Dialogue: 0,0:14:11.59,0:14:26.44,Default,,0,0,0,,{\i1}>> Rex: WAIT.{\i0}
+Dialogue: 0,0:14:26.44,0:14:36.88,Default,,0,0,0,,{\i1}>> THEY'RE MULTIPLYING, SIR,{\i0}\N{\i1}EXPONENTIALLY.{\i0}\N{\i1}ON THE MOVE AGAIN.{\i0}
+Dialogue: 0,0:14:36.88,0:14:37.81,Default,,0,0,0,,{\i1}EXPONENTIALLY.{\i0}\N{\i1}ON THE MOVE AGAIN.{\i0}\N{\i1}ORIGINAL COURSE.{\i0}
+Dialogue: 0,0:14:37.82,0:14:39.32,Default,,0,0,0,,{\i1}ON THE MOVE AGAIN.{\i0}\N{\i1}ORIGINAL COURSE.{\i0}\N{\i1}>> Rex: I'M GONNA GO OUT ON A{\i0}
+Dialogue: 0,0:14:39.32,0:14:39.99,Default,,0,0,0,,{\i1}ORIGINAL COURSE.{\i0}\N{\i1}>> Rex: I'M GONNA GO OUT ON A{\i0}\N{\i1}LIMB HERE.{\i0}
+Dialogue: 0,0:14:39.99,0:14:40.99,Default,,0,0,0,,{\i1}>> Rex: I'M GONNA GO OUT ON A{\i0}\N{\i1}LIMB HERE.{\i0}\N{\i1}I THINK WE MADE IT WORSE.{\i0}
+Dialogue: 0,0:14:40.99,0:14:42.19,Default,,0,0,0,,{\i1}LIMB HERE.{\i0}\N{\i1}I THINK WE MADE IT WORSE.{\i0}\N{\i1}>> White Knight: It seems we'll{\i0}
+Dialogue: 0,0:14:42.19,0:14:43.46,Default,,0,0,0,,{\i1}I THINK WE MADE IT WORSE.{\i0}\N{\i1}>> White Knight: It seems we'll{\i0}\N{\i1}have to implement the fallback{\i0}
+Dialogue: 0,0:14:43.46,0:14:43.79,Default,,0,0,0,,{\i1}>> White Knight: It seems we'll{\i0}\N{\i1}have to implement the fallback{\i0}\N{\i1}plan.{\i0}
+Dialogue: 0,0:14:43.79,0:14:44.82,Default,,0,0,0,,{\i1}have to implement the fallback{\i0}\N{\i1}plan.{\i0}\N{\i1}>> Dr. Holiday: [ GRUNTS ]{\i0}
+Dialogue: 0,0:14:44.82,0:14:46.25,Default,,0,0,0,,{\i1}plan.{\i0}\N{\i1}>> Dr. Holiday: [ GRUNTS ]{\i0}\N{\i1}SO, BLINDLY CHARGING FORWARD{\i0}
+Dialogue: 0,0:14:46.26,0:14:46.99,Default,,0,0,0,,{\i1}>> Dr. Holiday: [ GRUNTS ]{\i0}\N{\i1}SO, BLINDLY CHARGING FORWARD{\i0}\N{\i1}DIDN'T WORK?{\i0}
+Dialogue: 0,0:14:46.99,0:14:47.69,Default,,0,0,0,,{\i1}SO, BLINDLY CHARGING FORWARD{\i0}\N{\i1}DIDN'T WORK?{\i0}\N{\i1}I'M SHOCKED.{\i0}
+Dialogue: 0,0:14:47.69,0:14:48.99,Default,,0,0,0,,{\i1}DIDN'T WORK?{\i0}\N{\i1}I'M SHOCKED.{\i0}\N{\i1}>> Six: DOCTOR, WE COULD USE{\i0}
+Dialogue: 0,0:14:48.99,0:14:49.62,Default,,0,0,0,,{\i1}I'M SHOCKED.{\i0}\N{\i1}>> Six: DOCTOR, WE COULD USE{\i0}\N{\i1}YOUR HELP.{\i0}
+Dialogue: 0,0:14:49.63,0:14:51.06,Default,,0,0,0,,{\i1}>> Six: DOCTOR, WE COULD USE{\i0}\N{\i1}YOUR HELP.{\i0}\N{\i1}>> Dr. Holiday:{\i0} {\i1}NOW{\i0} YOU WANT TO
+Dialogue: 0,0:14:51.06,0:14:51.83,Default,,0,0,0,,{\i1}YOUR HELP.{\i0}\N{\i1}>> Dr. Holiday:{\i0} {\i1}NOW{\i0} YOU WANT TO\NLISTEN TO ME?!
+Dialogue: 0,0:14:51.83,0:14:53.33,Default,,0,0,0,,{\i1}>> Dr. Holiday:{\i0} {\i1}NOW{\i0} YOU WANT TO\NLISTEN TO ME?!\NI'VE GOT WORK TO DO.
+Dialogue: 0,0:14:53.33,0:14:55.46,Default,,0,0,0,,LISTEN TO ME?!\NI'VE GOT WORK TO DO.\N>> White Knight: I want troops
+Dialogue: 0,0:14:55.47,0:14:56.60,Default,,0,0,0,,I'VE GOT WORK TO DO.\N>> White Knight: I want troops\Non the ground.
+Dialogue: 0,0:14:56.60,0:14:58.60,Default,,0,0,0,,>> White Knight: I want troops\Non the ground.\NWe'll pick them off one by one.
+Dialogue: 0,0:14:58.60,0:15:11.98,Default,,0,0,0,,>> Bobo: GENTLEMEN, SAY HELLO TO\NTHE BROILER.\NYOUR BROILER IS YOUR FRIEND.
+Dialogue: 0,0:15:11.98,0:15:13.58,Default,,0,0,0,,THE BROILER.\NYOUR BROILER IS YOUR FRIEND.\NLEARN THE BROILER.
+Dialogue: 0,0:15:13.59,0:15:15.86,Default,,0,0,0,,YOUR BROILER IS YOUR FRIEND.\NLEARN THE BROILER.\NLOVE THE BROILER.
+Dialogue: 0,0:15:15.85,0:15:17.88,Default,,0,0,0,,LEARN THE BROILER.\NLOVE THE BROILER.\NFOCUSED MICROWAVE INDUCER.
+Dialogue: 0,0:15:17.89,0:15:20.09,Default,,0,0,0,,LOVE THE BROILER.\NFOCUSED MICROWAVE INDUCER.\NDO   {\i1}NO{\i0}PUT YOUR TONGUE ON IT.
+Dialogue: 0,0:15:20.09,0:15:20.69,Default,,0,0,0,,FOCUSED MICROWAVE INDUCER.\NDO   {\i1}NO{\i0}PUT YOUR TONGUE ON IT.\NTHIS?
+Dialogue: 0,0:15:20.69,0:15:21.62,Default,,0,0,0,,DO   {\i1}NO{\i0}PUT YOUR TONGUE ON IT.\NTHIS?\NDECORATIVE.
+Dialogue: 0,0:15:21.63,0:15:23.46,Default,,0,0,0,,THIS?\NDECORATIVE.\NBUT IT COMPLETES THE WHOLE
+Dialogue: 0,0:15:23.46,0:15:25.43,Default,,0,0,0,,DECORATIVE.\NBUT IT COMPLETES THE WHOLE\NBUG-SPRAYER MOTIF, DON'T YOU
+Dialogue: 0,0:15:25.43,0:15:27.53,Default,,0,0,0,,BUT IT COMPLETES THE WHOLE\NBUG-SPRAYER MOTIF, DON'T YOU\NTHINK?
+Dialogue: 0,0:15:27.53,0:15:29.36,Default,,0,0,0,,BUG-SPRAYER MOTIF, DON'T YOU\NTHINK?\N>> Six: CAPTAIN CALAN, WELCOME
+Dialogue: 0,0:15:29.37,0:15:30.34,Default,,0,0,0,,THINK?\N>> Six: CAPTAIN CALAN, WELCOME\NTO THE FIGHT.
+Dialogue: 0,0:15:30.34,0:15:31.64,Default,,0,0,0,,>> Six: CAPTAIN CALAN, WELCOME\NTO THE FIGHT.\N>> WOULDN'T MISS IT.
+Dialogue: 0,0:15:31.64,0:15:33.17,Default,,0,0,0,,TO THE FIGHT.\N>> WOULDN'T MISS IT.\N[ RUMBLING ]
+Dialogue: 0,0:15:33.17,0:15:34.74,Default,,0,0,0,,>> WOULDN'T MISS IT.\N[ RUMBLING ]\NTHIS THING WAS BUILT TO HOLD OFF
+Dialogue: 0,0:15:34.74,0:15:38.58,Default,,0,0,0,,[ RUMBLING ]\NTHIS THING WAS BUILT TO HOLD OFF\NMONGOLS ON HORSEBACK, NOT THAT.
+Dialogue: 0,0:15:38.58,0:15:39.91,Default,,0,0,0,,THIS THING WAS BUILT TO HOLD OFF\NMONGOLS ON HORSEBACK, NOT THAT.\N>> Rex: UM, SIX?
+Dialogue: 0,0:15:39.91,0:15:41.98,Default,,0,0,0,,MONGOLS ON HORSEBACK, NOT THAT.\N>> Rex: UM, SIX?\NNOW WOULD BE A GOOD TIME TO,
+Dialogue: 0,0:15:41.98,0:15:43.61,Default,,0,0,0,,>> Rex: UM, SIX?\NNOW WOULD BE A GOOD TIME TO,\NYOU KNOW, RALLY THE TROOPS, GET
+Dialogue: 0,0:15:43.62,0:15:44.99,Default,,0,0,0,,NOW WOULD BE A GOOD TIME TO,\NYOU KNOW, RALLY THE TROOPS, GET\NEVERYONE PUMPED UP FOR THE
+Dialogue: 0,0:15:44.98,0:15:45.48,Default,,0,0,0,,YOU KNOW, RALLY THE TROOPS, GET\NEVERYONE PUMPED UP FOR THE\NFIGHT.
+Dialogue: 0,0:15:45.48,0:15:47.01,Default,,0,0,0,,EVERYONE PUMPED UP FOR THE\NFIGHT.\N>> Six: COMMAND TO ALL POINTS,
+Dialogue: 0,0:15:47.02,0:15:49.29,Default,,0,0,0,,FIGHT.\N>> Six: COMMAND TO ALL POINTS,\NKEEP THOSE THINGS OFF THE WALL.
+Dialogue: 0,0:15:49.29,0:15:50.69,Default,,0,0,0,,>> Six: COMMAND TO ALL POINTS,\NKEEP THOSE THINGS OFF THE WALL.\NSIX OUT.
+Dialogue: 0,0:15:50.69,0:15:52.46,Default,,0,0,0,,KEEP THOSE THINGS OFF THE WALL.\NSIX OUT.\N>> Rex: WELL, {\i1}I'M{\i0} PUMPED.
+Dialogue: 0,0:15:52.46,0:15:54.19,Default,,0,0,0,,SIX OUT.\N>> Rex: WELL, {\i1}I'M{\i0} PUMPED.\N[ RUMBLING INTENSIFIES ]
+Dialogue: 0,0:15:54.19,0:15:56.19,Default,,0,0,0,,>> Rex: WELL, {\i1}I'M{\i0} PUMPED.\N[ RUMBLING INTENSIFIES ]\N>> Bobo: HERE THEY COME.
+Dialogue: 0,0:15:56.19,0:16:09.40,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:16:09.41,0:16:40.14,Default,,0,0,0,,>> Six: Another outbreak in\NSector 8.\N>> Bobo: 728.
+Dialogue: 0,0:16:40.14,0:16:41.97,Default,,0,0,0,,Sector 8.\N>> Bobo: 728.\N729.
+Dialogue: 0,0:16:41.97,0:16:43.44,Default,,0,0,0,,>> Bobo: 728.\N729.\N>> Rex: 833.
+Dialogue: 0,0:16:43.44,0:16:45.14,Default,,0,0,0,,729.\N>> Rex: 833.\N834.
+Dialogue: 0,0:16:45.14,0:16:56.22,Default,,0,0,0,,>> Six: We lost Post 7.\NAnd 8. And 3.
+Dialogue: 0,0:16:56.22,0:17:09.03,Default,,0,0,0,,>> WE'RE GETTING EATEN ALIVE!\N>> Rex: IN MY CASE, {\i1}NOT{\i0} A FIGURE\NOF SPEECH!
+Dialogue: 0,0:17:09.03,0:17:12.56,Default,,0,0,0,,>> Rex: IN MY CASE, {\i1}NOT{\i0} A FIGURE\NOF SPEECH!\N[ GRUNTS ]
+Dialogue: 0,0:17:12.57,0:17:14.30,Default,,0,0,0,,OF SPEECH!\N[ GRUNTS ]\N>> Six: ALL TROOPS, BEGIN
+Dialogue: 0,0:17:14.31,0:17:15.24,Default,,0,0,0,,[ GRUNTS ]\N>> Six: ALL TROOPS, BEGIN\NEVACUATION!
+Dialogue: 0,0:17:15.24,0:17:17.24,Default,,0,0,0,,>> Six: ALL TROOPS, BEGIN\NEVACUATION!\NFALL BACK!
+Dialogue: 0,0:17:17.24,0:17:27.62,Default,,0,0,0,,>> Rex: 1,012.\NGO!\N1,013.
+Dialogue: 0,0:17:27.62,0:17:29.09,Default,,0,0,0,,GO!\N1,013.\N>> Bobo: {\i1}YOU{\i0} GO!
+Dialogue: 0,0:17:29.09,0:17:30.02,Default,,0,0,0,,1,013.\N>> Bobo: {\i1}YOU{\i0} GO!\N1,0--
+Dialogue: 0,0:17:30.02,0:17:32.29,Default,,0,0,0,,>> Bobo: {\i1}YOU{\i0} GO!\N1,0--\N>> Six: Fall back! Now!
+Dialogue: 0,0:17:32.29,0:17:52.28,Default,,0,0,0,,SIX TO WHITE KNIGHT.\NDEFENSES HAVE FAILED.\N>> Rex: [ GRUNTS ]
+Dialogue: 0,0:17:56.88,0:18:01.75,Default,,0,0,0,,>> Six: SEND THE MAJORITY OF THE\NREGIMENT TO ASSIST IN THE\NEVACUATION EFFORT, THE KEEP,
+Dialogue: 0,0:18:01.75,0:18:02.15,Default,,0,0,0,,REGIMENT TO ASSIST IN THE\NEVACUATION EFFORT, THE KEEP,\NTOO.
+Dialogue: 0,0:18:02.15,0:18:03.72,Default,,0,0,0,,EVACUATION EFFORT, THE KEEP,\NTOO.\N>> Rex: YOU KNOW, CONSIDERING WE
+Dialogue: 0,0:18:03.72,0:18:05.25,Default,,0,0,0,,TOO.\N>> Rex: YOU KNOW, CONSIDERING WE\NJUST GOT KICKED OFF THE LARGEST
+Dialogue: 0,0:18:05.26,0:18:06.83,Default,,0,0,0,,>> Rex: YOU KNOW, CONSIDERING WE\NJUST GOT KICKED OFF THE LARGEST\NMANMADE STRUCTURE EVER BUILT AND
+Dialogue: 0,0:18:06.83,0:18:08.36,Default,,0,0,0,,JUST GOT KICKED OFF THE LARGEST\NMANMADE STRUCTURE EVER BUILT AND\NTHOSE THINGS KEEP TRYING TO EAT
+Dialogue: 0,0:18:08.36,0:18:09.83,Default,,0,0,0,,MANMADE STRUCTURE EVER BUILT AND\NTHOSE THINGS KEEP TRYING TO EAT\NME, I'M FEELING PRETTY GOOD
+Dialogue: 0,0:18:09.83,0:18:10.90,Default,,0,0,0,,THOSE THINGS KEEP TRYING TO EAT\NME, I'M FEELING PRETTY GOOD\NABOUT OUR CHANCES.
+Dialogue: 0,0:18:10.90,0:18:12.37,Default,,0,0,0,,ME, I'M FEELING PRETTY GOOD\NABOUT OUR CHANCES.\N>> Bobo: GLAD {\i1}SOMEONE{\i0} IS.
+Dialogue: 0,0:18:12.36,0:18:14.86,Default,,0,0,0,,ABOUT OUR CHANCES.\N>> Bobo: GLAD {\i1}SOMEONE{\i0} IS.\N>> Rex: HUH?
+Dialogue: 0,0:18:14.87,0:18:17.84,Default,,0,0,0,,>> Bobo: GLAD {\i1}SOMEONE{\i0} IS.\N>> Rex: HUH?\N[ ENGINE ROARS ]
+Dialogue: 0,0:18:17.84,0:18:26.25,Default,,0,0,0,,DOC!\NCAME TO WISH US LUCK?\N>> Dr. Holiday: NO.
+Dialogue: 0,0:18:26.24,0:18:28.57,Default,,0,0,0,,CAME TO WISH US LUCK?\N>> Dr. Holiday: NO.\NI CAME TO GIVE YOU THIS.
+Dialogue: 0,0:18:28.58,0:18:29.71,Default,,0,0,0,,>> Dr. Holiday: NO.\NI CAME TO GIVE YOU THIS.\NIT'S THE PHEROMONE.
+Dialogue: 0,0:18:29.71,0:18:31.28,Default,,0,0,0,,I CAME TO GIVE YOU THIS.\NIT'S THE PHEROMONE.\NAND YOU CAN HAVE {\i1}THESE{\i0} BACK.
+Dialogue: 0,0:18:31.28,0:18:32.91,Default,,0,0,0,,IT'S THE PHEROMONE.\NAND YOU CAN HAVE {\i1}THESE{\i0} BACK.\NFOUND TRACES BEHIND THE NYLON
+Dialogue: 0,0:18:32.92,0:18:33.75,Default,,0,0,0,,AND YOU CAN HAVE {\i1}THESE{\i0} BACK.\NFOUND TRACES BEHIND THE NYLON\NTAG.
+Dialogue: 0,0:18:33.75,0:18:36.05,Default,,0,0,0,,FOUND TRACES BEHIND THE NYLON\NTAG.\N[ LAUGHTER ]
+Dialogue: 0,0:18:36.05,0:18:37.58,Default,,0,0,0,,TAG.\N[ LAUGHTER ]\N>> Rex: IT'S MY {\i1}BACKUP{\i0} PAIR, ALL
+Dialogue: 0,0:18:37.59,0:18:39.02,Default,,0,0,0,,[ LAUGHTER ]\N>> Rex: IT'S MY {\i1}BACKUP{\i0} PAIR, ALL\NRIGHT?!
+Dialogue: 0,0:18:39.02,0:18:40.09,Default,,0,0,0,,>> Rex: IT'S MY {\i1}BACKUP{\i0} PAIR, ALL\NRIGHT?!\NTHIS GOING TO BE ENOUGH?
+Dialogue: 0,0:18:40.09,0:18:41.39,Default,,0,0,0,,RIGHT?!\NTHIS GOING TO BE ENOUGH?\N>> Dr. Holiday: IT'S EXTREMELY
+Dialogue: 0,0:18:41.39,0:18:42.49,Default,,0,0,0,,THIS GOING TO BE ENOUGH?\N>> Dr. Holiday: IT'S EXTREMELY\NCONCENTRATED.
+Dialogue: 0,0:18:42.49,0:18:46.02,Default,,0,0,0,,>> Dr. Holiday: IT'S EXTREMELY\NCONCENTRATED.\NBUT JUST IN CASE...
+Dialogue: 0,0:18:46.03,0:18:47.86,Default,,0,0,0,,CONCENTRATED.\NBUT JUST IN CASE...\N>> Rex: THAT'S A LOT OF GOO.
+Dialogue: 0,0:18:47.87,0:18:49.94,Default,,0,0,0,,BUT JUST IN CASE...\N>> Rex: THAT'S A LOT OF GOO.\N>> Six: DOCTOR, GOOD TO SEE YOU.
+Dialogue: 0,0:18:49.93,0:18:51.60,Default,,0,0,0,,>> Rex: THAT'S A LOT OF GOO.\N>> Six: DOCTOR, GOOD TO SEE YOU.\N>> Dr. Holiday: YES. IT IS.
+Dialogue: 0,0:18:51.60,0:18:53.23,Default,,0,0,0,,>> Six: DOCTOR, GOOD TO SEE YOU.\N>> Dr. Holiday: YES. IT IS.\NWE HAVE A PLAN TO LURE THE
+Dialogue: 0,0:18:53.24,0:18:54.71,Default,,0,0,0,,>> Dr. Holiday: YES. IT IS.\NWE HAVE A PLAN TO LURE THE\NCREATURES BACK INTO THE DESERT.
+Dialogue: 0,0:18:54.71,0:18:56.08,Default,,0,0,0,,WE HAVE A PLAN TO LURE THE\NCREATURES BACK INTO THE DESERT.\N>> Six: THE SWARM COVERS HALF
+Dialogue: 0,0:18:56.07,0:18:56.94,Default,,0,0,0,,CREATURES BACK INTO THE DESERT.\N>> Six: THE SWARM COVERS HALF\NTHE PROVINCE.
+Dialogue: 0,0:18:56.94,0:18:58.54,Default,,0,0,0,,>> Six: THE SWARM COVERS HALF\NTHE PROVINCE.\NEVEN OUR FASTEST JET COULDN'T
+Dialogue: 0,0:18:58.54,0:18:59.31,Default,,0,0,0,,THE PROVINCE.\NEVEN OUR FASTEST JET COULDN'T\NFLY AROUND.
+Dialogue: 0,0:18:59.31,0:19:01.14,Default,,0,0,0,,EVEN OUR FASTEST JET COULDN'T\NFLY AROUND.\N>> Dr. Holiday: THEN WE GO OVER.
+Dialogue: 0,0:19:01.15,0:19:02.02,Default,,0,0,0,,FLY AROUND.\N>> Dr. Holiday: THEN WE GO OVER.\NREX, LOAD UP!
+Dialogue: 0,0:19:02.01,0:19:02.64,Default,,0,0,0,,>> Dr. Holiday: THEN WE GO OVER.\NREX, LOAD UP!\N>> Rex: ME?!
+Dialogue: 0,0:19:02.65,0:19:03.68,Default,,0,0,0,,REX, LOAD UP!\N>> Rex: ME?!\NPUT IT IN A MISSILE OR
+Dialogue: 0,0:19:03.68,0:19:04.25,Default,,0,0,0,,>> Rex: ME?!\NPUT IT IN A MISSILE OR\NSOMETHING!
+Dialogue: 0,0:19:04.25,0:19:05.58,Default,,0,0,0,,PUT IT IN A MISSILE OR\NSOMETHING!\N>> Dr. Holiday: THIS SUBSTANCE
+Dialogue: 0,0:19:05.58,0:19:06.91,Default,,0,0,0,,SOMETHING!\N>> Dr. Holiday: THIS SUBSTANCE\NIS PROXIMITY-BASED.
+Dialogue: 0,0:19:06.92,0:19:08.92,Default,,0,0,0,,>> Dr. Holiday: THIS SUBSTANCE\NIS PROXIMITY-BASED.\NI NEED YOUR ACCURACY.
+Dialogue: 0,0:19:08.92,0:19:22.30,Default,,0,0,0,,HOP ON.\N>> Rex: ANY LAST-MINUTE\NINSTRUCTIONS?
+Dialogue: 0,0:19:22.30,0:19:23.90,Default,,0,0,0,,>> Rex: ANY LAST-MINUTE\NINSTRUCTIONS?\N>> Dr. Holiday: TRY NOT TO DIE
+Dialogue: 0,0:19:23.90,0:19:31.54,Default,,0,0,0,,INSTRUCTIONS?\N>> Dr. Holiday: TRY NOT TO DIE\NTHIS TIME.
+Dialogue: 0,0:19:31.54,0:19:33.71,Default,,0,0,0,,>> Dr. Holiday: TRY NOT TO DIE\NTHIS TIME.\NBravo Squadron, you're up.
+Dialogue: 0,0:19:33.71,0:19:35.71,Default,,0,0,0,,THIS TIME.\NBravo Squadron, you're up.\NShoot anything that moves.
+Dialogue: 0,0:19:35.71,0:19:58.46,Default,,0,0,0,,>> Rex: [ GRUNTS ]\NDOC, PUNCH OUT!
+Dialogue: 0,0:19:58.47,0:20:30.40,Default,,0,0,0,,NOOOO!\N>> [ CHITTERING ]\N>> [ ROARS ]
+Dialogue: 0,0:20:30.40,0:20:31.13,Default,,0,0,0,,>> [ CHITTERING ]\N>> [ ROARS ]\N[ SQUISHES ]
+Dialogue: 0,0:20:31.14,0:20:32.24,Default,,0,0,0,,>> [ ROARS ]\N[ SQUISHES ]\N>> Rex: UGH.
+Dialogue: 0,0:20:32.24,0:20:38.71,Default,,0,0,0,,[ SQUISHES ]\N>> Rex: UGH.\NTHAT IS {\i1}TOTALLY{\i0} MESSED UP.
+Dialogue: 0,0:20:38.71,0:20:40.24,Default,,0,0,0,,>> Rex: UGH.\NTHAT IS {\i1}TOTALLY{\i0} MESSED UP.\NDOC! WAKE UP!
+Dialogue: 0,0:20:40.25,0:20:41.68,Default,,0,0,0,,THAT IS {\i1}TOTALLY{\i0} MESSED UP.\NDOC! WAKE UP!\NI ACCIDENTALLY FIRED THE GUNK.
+Dialogue: 0,0:20:41.68,0:20:43.11,Default,,0,0,0,,DOC! WAKE UP!\NI ACCIDENTALLY FIRED THE GUNK.\NNOW THEY'RE {\i1}EATING{\i0} EACH OTHER!
+Dialogue: 0,0:20:43.11,0:20:44.44,Default,,0,0,0,,I ACCIDENTALLY FIRED THE GUNK.\NNOW THEY'RE {\i1}EATING{\i0} EACH OTHER!\N>> Dr. Holiday: OF COURSE.
+Dialogue: 0,0:20:44.45,0:20:46.12,Default,,0,0,0,,NOW THEY'RE {\i1}EATING{\i0} EACH OTHER!\N>> Dr. Holiday: OF COURSE.\NTHIS "GUNK" IS A HUNDRED TIMES
+Dialogue: 0,0:20:46.12,0:20:47.92,Default,,0,0,0,,>> Dr. Holiday: OF COURSE.\NTHIS "GUNK" IS A HUNDRED TIMES\NMORE POTENT THAN WHAT'S IN THEM.
+Dialogue: 0,0:20:47.92,0:20:49.59,Default,,0,0,0,,THIS "GUNK" IS A HUNDRED TIMES\NMORE POTENT THAN WHAT'S IN THEM.\NWE'RE HIJACKING {\i1}THEIR{\i0} BIOLOGY
+Dialogue: 0,0:20:49.59,0:20:51.19,Default,,0,0,0,,MORE POTENT THAN WHAT'S IN THEM.\NWE'RE HIJACKING {\i1}THEIR{\i0} BIOLOGY\NAND USING IT AGAINST THEM!
+Dialogue: 0,0:20:51.19,0:20:53.12,Default,,0,0,0,,WE'RE HIJACKING {\i1}THEIR{\i0} BIOLOGY\NAND USING IT AGAINST THEM!\N>> Six: I WANT SPRAYERS IN HERE.
+Dialogue: 0,0:20:53.12,0:20:55.12,Default,,0,0,0,,AND USING IT AGAINST THEM!\N>> Six: I WANT SPRAYERS IN HERE.\NMODIFY THE BOMBERS, AS WELL.
+Dialogue: 0,0:20:55.13,0:21:23.72,Default,,0,0,0,,IT'S WORKING.
+Dialogue: 0,0:21:23.72,0:21:38.83,Default,,0,0,0,,>> Bobo: THAT'S ONE MORE FOR ME.\N>> Rex: YEAH, WELL, I GOT THE\NREST OF THEM.
+Dialogue: 0,0:21:38.84,0:21:49.18,Default,,0,0,0,,>>   {\i1}A MASSIVE SECTION OF THE{\i0}\N{\i1}GREAT WALL WAS FELLED{\i0}\N{\i1}TRAGICALLY YESTERDAY.{\i0}
+Dialogue: 0,0:21:49.18,0:21:50.91,Default,,0,0,0,,{\i1}GREAT WALL WAS FELLED{\i0}\N{\i1}TRAGICALLY YESTERDAY.{\i0}\N{\i1}BUT AS THE WORLD MOURNS, IT{\i0}
+Dialogue: 0,0:21:50.92,0:21:52.85,Default,,0,0,0,,{\i1}TRAGICALLY YESTERDAY.{\i0}\N{\i1}BUT AS THE WORLD MOURNS, IT{\i0}\N{\i1}ALSO CELEBRATES THE MILLIONS OF{\i0}
+Dialogue: 0,0:21:52.85,0:21:54.62,Default,,0,0,0,,{\i1}BUT AS THE WORLD MOURNS, IT{\i0}\N{\i1}ALSO CELEBRATES THE MILLIONS OF{\i0}\N{\i1}LIVES SAVED IN ASIA, LIVES{\i0}
+Dialogue: 0,0:21:54.62,0:21:56.15,Default,,0,0,0,,{\i1}ALSO CELEBRATES THE MILLIONS OF{\i0}\N{\i1}LIVES SAVED IN ASIA, LIVES{\i0}\N{\i1}SAVED IN LARGE PART TO{\i0}
+Dialogue: 0,0:21:56.15,0:21:58.08,Default,,0,0,0,,{\i1}LIVES SAVED IN ASIA, LIVES{\i0}\N{\i1}SAVED IN LARGE PART TO{\i0}\N{\i1}SOMETHING YOU MIGHT FIND HARD{\i0}
+Dialogue: 0,0:21:58.09,0:21:58.99,Default,,0,0,0,,{\i1}SAVED IN LARGE PART TO{\i0}\N{\i1}SOMETHING YOU MIGHT FIND HARD{\i0}\N{\i1}TO BELIEVE...{\i0}
+Dialogue: 0,0:21:58.99,0:22:01.42,Default,,0,0,0,,{\i1}SOMETHING YOU MIGHT FIND HARD{\i0}\N{\i1}TO BELIEVE...{\i0}\N{\i1}>> Bobo: WAIT FOR IT...{\i0}
+Dialogue: 0,0:22:01.43,0:22:02.76,Default,,0,0,0,,{\i1}TO BELIEVE...{\i0}\N{\i1}>> Bobo: WAIT FOR IT...{\i0}\N{\i1}>>{\i0}   {\i1}THESE COLORFUL UNDIES.{\i0}
+Dialogue: 0,0:22:02.76,0:22:03.53,Default,,0,0,0,,{\i1}>> Bobo: WAIT FOR IT...{\i0}\N{\i1}>>{\i0}   {\i1}THESE COLORFUL UNDIES.{\i0}\N{\i1}[ LAUGHTER ]{\i0}
+Dialogue: 0,0:22:03.53,0:22:04.93,Default,,0,0,0,,{\i1}>>{\i0}   {\i1}THESE COLORFUL UNDIES.{\i0}\N{\i1}[ LAUGHTER ]{\i0}\N{\i1}OUR SOURCES SAY THEY GAVE{\i0}
+Dialogue: 0,0:22:04.93,0:22:06.60,Default,,0,0,0,,{\i1}[ LAUGHTER ]{\i0}\N{\i1}OUR SOURCES SAY THEY GAVE{\i0}\N{\i1}PROVIDENCE SCIENTISTS THE SCENT{\i0}
+Dialogue: 0,0:22:06.60,0:22:08.23,Default,,0,0,0,,{\i1}OUR SOURCES SAY THEY GAVE{\i0}\N{\i1}PROVIDENCE SCIENTISTS THE SCENT{\i0}\N{\i1}THEY NEEDED TO TURN THOSE BUGS{\i0}
+Dialogue: 0,0:22:08.23,0:22:09.50,Default,,0,0,0,,{\i1}PROVIDENCE SCIENTISTS THE SCENT{\i0}\N{\i1}THEY NEEDED TO TURN THOSE BUGS{\i0}\N{\i1}AGAINST THEMSELVES.{\i0}
+Dialogue: 0,0:22:09.50,0:22:11.30,Default,,0,0,0,,{\i1}THEY NEEDED TO TURN THOSE BUGS{\i0}\N{\i1}AGAINST THEMSELVES.{\i0}\N{\i1}>> Rex: WHY IS MY UNDERWEAR ON{\i0}
+Dialogue: 0,0:22:11.30,0:22:15.27,Default,,0,0,0,,{\i1}AGAINST THEMSELVES.{\i0}\N{\i1}>> Rex: WHY IS MY UNDERWEAR ON{\i0}\N{\i1}TV?{\i0}
+Dialogue: 0,0:22:15.27,0:22:17.37,Default,,0,0,0,,{\i1}>> Rex: WHY IS MY UNDERWEAR ON{\i0}\N{\i1}TV?{\i0}\N{\i1}SOURCES?{\i0}
+Dialogue: 0,0:22:17.38,0:22:18.78,Default,,0,0,0,,{\i1}TV?{\i0}\N{\i1}SOURCES?{\i0}\N{\i1}THIS WOULDN'T HAVE ANYTHING TO{\i0}
+Dialogue: 0,0:22:18.78,0:22:20.21,Default,,0,0,0,,{\i1}SOURCES?{\i0}\N{\i1}THIS WOULDN'T HAVE ANYTHING TO{\i0}\N{\i1}DO WITH THE FACT THAT I STOMPED{\i0}
+Dialogue: 0,0:22:20.21,0:22:22.44,Default,,0,0,0,,{\i1}THIS WOULDN'T HAVE ANYTHING TO{\i0}\N{\i1}DO WITH THE FACT THAT I STOMPED{\i0}\N{\i1}MORE BUGS THAN YOU, WOULD IT?{\i0}
+Dialogue: 0,0:22:22.45,0:22:23.48,Default,,0,0,0,,{\i1}DO WITH THE FACT THAT I STOMPED{\i0}\N{\i1}MORE BUGS THAN YOU, WOULD IT?{\i0}\N{\i1}>> Bobo: HEH.{\i0}
+Dialogue: 0,0:22:23.48,0:22:24.88,Default,,0,0,0,,{\i1}MORE BUGS THAN YOU, WOULD IT?{\i0}\N{\i1}>> Bobo: HEH.{\i0}\N{\i1}WHAT DO{\i0} {\i1}YOU{\i0} THINK?
+Dialogue: 0,0:22:24.88,0:22:27.01,Default,,0,0,0,,{\i1}>> Bobo: HEH.{\i0}\N{\i1}WHAT DO{\i0} {\i1}YOU{\i0} THINK?\N>> Rex: I THINK I'M GOING BACK
+Dialogue: 0,0:22:27.02,0:22:27.99,Default,,0,0,0,,{\i1}WHAT DO{\i0} {\i1}YOU{\i0} THINK?\N>> Rex: I THINK I'M GOING BACK\NTO BED NOW.
+Dialogue: 0,0:22:27.99,0:22:29.89,Default,,0,0,0,,>> Rex: I THINK I'M GOING BACK\NTO BED NOW.\N>> Bobo: VROOM, VROOM.
